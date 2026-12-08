@@ -130,7 +130,7 @@ idea that deserves to be reusable, you are welcome here.
 | [Terminology Keeper](./skills/terminology-keeper/SKILL.md) | Languages & Translation, Productivity | Builds and applies a consistent glossary for translation — extracting recurring domain terms, suggesting preferred translations, and flagging inconsistencies so terminology stays uniform across a page or document. |
 | [Tone Rewriter](./skills/tone-rewriter/SKILL.md) | Writing & Communication | Rewrites selected text to match a requested tone such as professional, friendly, casual, formal, confident, or empathetic, while preserving meaning, facts, and formatting. |
 | [Translate](./skills/translate/SKILL.md) | Languages & Translation | Translates selected or provided text into a chosen target language while preserving meaning, tone, and formatting. |
-| [Write Simply](./skills/write-simply/SKILL.md) | Writing & Communication | Rewrites selected or provided text in ordinary words and simple sentences, so the ideas reach the reader without the prose getting in the way, following Paul Graham's essay "Write Simply". |
+| [Write Simply](./skills/write-simply/SKILL.md) | Writing & Communication | Rewrites the user's own draft in ordinary words and simple sentences, so the ideas reach the reader without the prose getting in the way, following Paul Graham's essay "Write Simply". |
 <!-- surfmind:official-skills:end -->
 
 </details>
