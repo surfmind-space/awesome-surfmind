@@ -69,6 +69,7 @@ Community-maintained SurfMind-compatible skills.
 | [Chart Designer](https://github.com/claude-office-skills/skills/tree/main/chart-designer) | claude-office-skills | minnxdao | Data & Analytics, Social & Content | Designs data visualizations, chart choices, dashboards, and chart configuration guidance. |  |
 | [Diagram Creator](https://github.com/claude-office-skills/skills/tree/main/diagram-creator) | claude-office-skills | minnxdao | Social & Content, Coding & Development | Creates text-based diagrams such as Mermaid, PlantUML, flowcharts, sequences, and architecture diagrams. |  |
 | [Suspicious Email](https://github.com/claude-office-skills/skills/tree/main/suspicious-email) | claude-office-skills | minnxdao | Security & Trust, Writing & Communication | Analyzes emails for phishing, scam indicators, impersonation, and security threats. |  |
+| [IMBA Wallet Agent](https://github.com/IMBAwallet/agent-mcp/tree/main/skills/imba-agent) | IMBAwallet | clnt2021 | Finance & Payments, Automation | Connect AI agents to keyless IMBA Wallet docs MCP and Ed25519 prepaid spend for virtual Visa/Mastercard cards, 150+ country travel eSIMs, and 20,000+ gift cards with zero crypto-withdrawal endpoints. | [Docs](https://api-docs.imbawallet.com/agent) |
 <!-- surfmind:awesome-table:end -->
 
 ## Entries
@@ -1301,6 +1302,27 @@ submittedBy: "minnxdao"
 tags:
   - security
   - writing
+-->
+
+</details>
+
+<details>
+<summary><strong>IMBA Wallet Agent</strong></summary>
+
+Connect AI agents to keyless IMBA Wallet docs MCP and Ed25519 prepaid spend for virtual Visa/Mastercard cards, 150+ country travel eSIMs, and 20,000+ gift cards with zero crypto-withdrawal endpoints.
+
+- Source: https://github.com/IMBAwallet/agent-mcp/tree/main/skills/imba-agent
+- Submitted by: clnt2021
+- Tags: finance, payments, mcp
+
+<!-- surfmind:community-skill
+url: https://github.com/IMBAwallet/agent-mcp/tree/main/skills/imba-agent
+shortDescription: Connect AI agents to keyless IMBA Wallet docs MCP and Ed25519 prepaid spend for virtual Visa/Mastercard cards, 150+ country travel eSIMs, and 20,000+ gift cards.
+submittedBy: "clnt2021"
+tags:
+  - finance
+  - payments
+  - mcp
 -->
 
 </details>
