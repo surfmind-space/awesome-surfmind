@@ -78,6 +78,18 @@ Community-maintained SurfMind-compatible skills.
 | [Hard Call](https://github.com/alirezarezvani/claude-skills/tree/main/c-level-advisor/executive-mentor/skills/hard-call) | alirezarezvani | minnxdao | Productivity, Career | Work through a decision where every option hurts, with a reversibility check, the 10/10/10 test, stakeholder mapping and a communication plan. |  |
 | [Business Name Fit](https://github.com/alirezarezvani/claude-skills/tree/main/marketing-skill/skills/business-name-fit) | alirezarezvani | minnxdao | Marketing & Sales | Check a company, brand or product name for pronunciation, unwanted meanings abroad, trust and distinctiveness before you commit, and suggest stronger names. |  |
 | [Meeting Analyzer](https://github.com/alirezarezvani/claude-skills/tree/main/project-management/skills/meeting-analyzer) | alirezarezvani | minnxdao | Productivity, Career | Analyze meeting transcripts for speaking ratio, filler words, directness, listening and facilitation, and report how you come across with evidence and growth tips. |  |
+| [Brand Copywriter](https://github.com/ognjengt/founder-skills/tree/main/skills/brand-copywriter) | ognjengt | minnxdao | Writing & Communication, Marketing & Sales | Write ads, landing pages, sales pages, email sequences and product descriptions with proven copywriting frameworks. |  |
+| [Competitor Intel](https://github.com/ognjengt/founder-skills/tree/main/skills/competitor-intel) | ognjengt | minnxdao | Reading & Research, Marketing & Sales | Research competitors on the web for verified business metrics, leverage points you can exploit and the moves they are likely to make next. |  |
+| [CRO Optimization](https://github.com/ognjengt/founder-skills/tree/main/skills/cro-optimization) | ognjengt | minnxdao | Marketing & Sales | Audit a landing page against proven conversion principles and get a report of fixes that raise signups and sales. |  |
+| [Go To Market Plan](https://github.com/ognjengt/founder-skills/tree/main/skills/go-to-market-plan) | ognjengt | minnxdao | Marketing & Sales, Productivity | Get the three best go to market strategies for your stage, product and market, after a few diagnostic questions. |  |
+| [LinkedIn Writer](https://github.com/ognjengt/founder-skills/tree/main/skills/linkedin-writer) | ognjengt | minnxdao | Writing & Communication, Social & Content | Write engaging LinkedIn posts from proven formats and templates, matched to your own voice. |  |
+| [Marketing Idea Matcher](https://github.com/ognjengt/founder-skills/tree/main/skills/marketing-ideas) | ognjengt | minnxdao | Marketing & Sales | Match your business against a database of 170+ proven marketing strategies and get the ideas that fit it best. |  |
+| [Outreach Specialist](https://github.com/ognjengt/founder-skills/tree/main/skills/outreach-specialist) | ognjengt | minnxdao | Writing & Communication, Marketing & Sales | Write personalized cold emails, LinkedIn DMs and follow up sequences that get replies and book calls. |  |
+| [Product Hunt Launch Plan](https://github.com/ognjengt/founder-skills/tree/main/skills/product-hunt-launch-plan) | ognjengt | minnxdao | Marketing & Sales | Build a personalized, step by step Product Hunt launch plan and checklist aimed at ranking first on launch day. |  |
+| [SOP Creator](https://github.com/ognjengt/founder-skills/tree/main/skills/sop-creator) | ognjengt | minnxdao | Productivity | Turn a repeatable business process into a detailed standard operating procedure with clear steps, roles and checks. |  |
+| [Strategic Planning](https://github.com/ognjengt/founder-skills/tree/main/skills/strategic-planning) | ognjengt | minnxdao | Productivity, Marketing & Sales | Find the three highest impact next moves for growing your business, after a few questions about bottlenecks and opportunities. |  |
+| [Viral Hook Creator](https://github.com/ognjengt/founder-skills/tree/main/skills/viral-hook-creator) | ognjengt | minnxdao | Writing & Communication, Social & Content | Write attention grabbing openings for posts, threads and videos from proven psychological patterns and trigger words. |  |
+| [X Writer](https://github.com/ognjengt/founder-skills/tree/main/skills/x-writer) | ognjengt | minnxdao | Writing & Communication, Social & Content | Write engaging X posts and threads from proven formats and templates, matched to your own voice. |  |
 <!-- surfmind:awesome-table:end -->
 
 ## Entries
@@ -1487,6 +1499,242 @@ submittedBy: "minnxdao"
 tags:
   - productivity
   - career
+-->
+
+</details>
+
+<details>
+<summary><strong>Brand Copywriter</strong></summary>
+
+Write ads, landing pages, sales pages, email sequences and product descriptions with proven copywriting frameworks.
+
+- Source: https://github.com/ognjengt/founder-skills/tree/main/skills/brand-copywriter
+- Submitted by: minnxdao
+- Tags: writing, marketing
+
+<!-- surfmind:community-skill
+url: https://github.com/ognjengt/founder-skills/tree/main/skills/brand-copywriter
+shortDescription: Write ads, landing pages, sales pages, email sequences and product descriptions with proven copywriting frameworks.
+submittedBy: "minnxdao"
+tags:
+  - writing
+  - marketing
+-->
+
+</details>
+
+<details>
+<summary><strong>Competitor Intel</strong></summary>
+
+Research competitors on the web for verified business metrics, leverage points you can exploit and the moves they are likely to make next.
+
+- Source: https://github.com/ognjengt/founder-skills/tree/main/skills/competitor-intel
+- Submitted by: minnxdao
+- Tags: research, marketing
+
+<!-- surfmind:community-skill
+url: https://github.com/ognjengt/founder-skills/tree/main/skills/competitor-intel
+shortDescription: Research competitors on the web for verified business metrics, leverage points you can exploit and the moves they are likely to make next.
+submittedBy: "minnxdao"
+tags:
+  - research
+  - marketing
+-->
+
+</details>
+
+<details>
+<summary><strong>CRO Optimization</strong></summary>
+
+Audit a landing page against proven conversion principles and get a report of fixes that raise signups and sales.
+
+- Source: https://github.com/ognjengt/founder-skills/tree/main/skills/cro-optimization
+- Submitted by: minnxdao
+- Tags: marketing
+
+<!-- surfmind:community-skill
+url: https://github.com/ognjengt/founder-skills/tree/main/skills/cro-optimization
+shortDescription: Audit a landing page against proven conversion principles and get a report of fixes that raise signups and sales.
+submittedBy: "minnxdao"
+tags:
+  - marketing
+-->
+
+</details>
+
+<details>
+<summary><strong>Go To Market Plan</strong></summary>
+
+Get the three best go to market strategies for your stage, product and market, after a few diagnostic questions.
+
+- Source: https://github.com/ognjengt/founder-skills/tree/main/skills/go-to-market-plan
+- Submitted by: minnxdao
+- Tags: marketing, productivity
+
+<!-- surfmind:community-skill
+url: https://github.com/ognjengt/founder-skills/tree/main/skills/go-to-market-plan
+shortDescription: Get the three best go to market strategies for your stage, product and market, after a few diagnostic questions.
+submittedBy: "minnxdao"
+tags:
+  - marketing
+  - productivity
+-->
+
+</details>
+
+<details>
+<summary><strong>LinkedIn Writer</strong></summary>
+
+Write engaging LinkedIn posts from proven formats and templates, matched to your own voice.
+
+- Source: https://github.com/ognjengt/founder-skills/tree/main/skills/linkedin-writer
+- Submitted by: minnxdao
+- Tags: writing, content
+
+<!-- surfmind:community-skill
+url: https://github.com/ognjengt/founder-skills/tree/main/skills/linkedin-writer
+shortDescription: Write engaging LinkedIn posts from proven formats and templates, matched to your own voice.
+submittedBy: "minnxdao"
+tags:
+  - writing
+  - content
+-->
+
+</details>
+
+<details>
+<summary><strong>Marketing Idea Matcher</strong></summary>
+
+Match your business against a database of 170+ proven marketing strategies and get the ideas that fit it best.
+
+- Source: https://github.com/ognjengt/founder-skills/tree/main/skills/marketing-ideas
+- Submitted by: minnxdao
+- Tags: marketing
+
+<!-- surfmind:community-skill
+url: https://github.com/ognjengt/founder-skills/tree/main/skills/marketing-ideas
+shortDescription: Match your business against a database of 170+ proven marketing strategies and get the ideas that fit it best.
+submittedBy: "minnxdao"
+tags:
+  - marketing
+-->
+
+</details>
+
+<details>
+<summary><strong>Outreach Specialist</strong></summary>
+
+Write personalized cold emails, LinkedIn DMs and follow up sequences that get replies and book calls.
+
+- Source: https://github.com/ognjengt/founder-skills/tree/main/skills/outreach-specialist
+- Submitted by: minnxdao
+- Tags: writing, marketing
+
+<!-- surfmind:community-skill
+url: https://github.com/ognjengt/founder-skills/tree/main/skills/outreach-specialist
+shortDescription: Write personalized cold emails, LinkedIn DMs and follow up sequences that get replies and book calls.
+submittedBy: "minnxdao"
+tags:
+  - writing
+  - marketing
+-->
+
+</details>
+
+<details>
+<summary><strong>Product Hunt Launch Plan</strong></summary>
+
+Build a personalized, step by step Product Hunt launch plan and checklist aimed at ranking first on launch day.
+
+- Source: https://github.com/ognjengt/founder-skills/tree/main/skills/product-hunt-launch-plan
+- Submitted by: minnxdao
+- Tags: marketing
+
+<!-- surfmind:community-skill
+url: https://github.com/ognjengt/founder-skills/tree/main/skills/product-hunt-launch-plan
+shortDescription: Build a personalized, step by step Product Hunt launch plan and checklist aimed at ranking first on launch day.
+submittedBy: "minnxdao"
+tags:
+  - marketing
+-->
+
+</details>
+
+<details>
+<summary><strong>SOP Creator</strong></summary>
+
+Turn a repeatable business process into a detailed standard operating procedure with clear steps, roles and checks.
+
+- Source: https://github.com/ognjengt/founder-skills/tree/main/skills/sop-creator
+- Submitted by: minnxdao
+- Tags: productivity
+
+<!-- surfmind:community-skill
+url: https://github.com/ognjengt/founder-skills/tree/main/skills/sop-creator
+shortDescription: Turn a repeatable business process into a detailed standard operating procedure with clear steps, roles and checks.
+submittedBy: "minnxdao"
+tags:
+  - productivity
+-->
+
+</details>
+
+<details>
+<summary><strong>Strategic Planning</strong></summary>
+
+Find the three highest impact next moves for growing your business, after a few questions about bottlenecks and opportunities.
+
+- Source: https://github.com/ognjengt/founder-skills/tree/main/skills/strategic-planning
+- Submitted by: minnxdao
+- Tags: productivity, marketing
+
+<!-- surfmind:community-skill
+url: https://github.com/ognjengt/founder-skills/tree/main/skills/strategic-planning
+shortDescription: Find the three highest impact next moves for growing your business, after a few questions about bottlenecks and opportunities.
+submittedBy: "minnxdao"
+tags:
+  - productivity
+  - marketing
+-->
+
+</details>
+
+<details>
+<summary><strong>Viral Hook Creator</strong></summary>
+
+Write attention grabbing openings for posts, threads and videos from proven psychological patterns and trigger words.
+
+- Source: https://github.com/ognjengt/founder-skills/tree/main/skills/viral-hook-creator
+- Submitted by: minnxdao
+- Tags: writing, content
+
+<!-- surfmind:community-skill
+url: https://github.com/ognjengt/founder-skills/tree/main/skills/viral-hook-creator
+shortDescription: Write attention grabbing openings for posts, threads and videos from proven psychological patterns and trigger words.
+submittedBy: "minnxdao"
+tags:
+  - writing
+  - content
+-->
+
+</details>
+
+<details>
+<summary><strong>X Writer</strong></summary>
+
+Write engaging X posts and threads from proven formats and templates, matched to your own voice.
+
+- Source: https://github.com/ognjengt/founder-skills/tree/main/skills/x-writer
+- Submitted by: minnxdao
+- Tags: writing, content
+
+<!-- surfmind:community-skill
+url: https://github.com/ognjengt/founder-skills/tree/main/skills/x-writer
+shortDescription: Write engaging X posts and threads from proven formats and templates, matched to your own voice.
+submittedBy: "minnxdao"
+tags:
+  - writing
+  - content
 -->
 
 </details>
