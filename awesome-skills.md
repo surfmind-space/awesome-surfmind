@@ -96,6 +96,8 @@ Community-maintained SurfMind-compatible skills.
 | [Blitz SEO](https://github.com/Illyism/seo-skills/tree/main/seo/blitz-seo) | Illyism | minnxdao | Marketing & Sales | Plan a 30 day SEO sprint that focuses intent, internal links, proof and backlinks on one money page to push it into the top three. |  |
 | [Blog Refresher](https://github.com/Illyism/seo-skills/tree/main/seo/blog-refresher) | Illyism | minnxdao | Social & Content, Marketing & Sales | Refresh an existing blog post to outrank competitors with a six phase content audit and search results gap analysis. |  |
 | [SEO Title Optimization](https://github.com/Illyism/seo-skills/tree/main/seo/seo-title-optimization) | Illyism | minnxdao | Social & Content, Marketing & Sales | Audit and rewrite page titles and title tags for higher click through, no truncation and alignment with the H1. |  |
+| [Viral Hooks](https://github.com/blotato/contentskills/tree/main/skills/viral-hooks) | blotato | minnxdao | Writing & Communication, Social & Content | Pick the strongest of 100 proven hook frameworks for a topic and platform, fill it in and offer three variations. |  |
+| [Post Grader](https://github.com/blotato/contentskills/tree/main/skills/post-grader) | blotato | minnxdao | Writing & Communication, Social & Content | Grade a social media post out of 10 on hook strength, curiosity, emotion, shareability and platform fit, with the top three fixes. |  |
 <!-- surfmind:awesome-table:end -->
 
 ## Entries
@@ -1860,6 +1862,46 @@ submittedBy: "minnxdao"
 tags:
   - content
   - marketing
+-->
+
+</details>
+
+<details>
+<summary><strong>Viral Hooks</strong></summary>
+
+Pick the strongest of 100 proven hook frameworks for a topic and platform, fill it in and offer three variations.
+
+- Source: https://github.com/blotato/contentskills/tree/main/skills/viral-hooks
+- Submitted by: minnxdao
+- Tags: writing, content
+
+<!-- surfmind:community-skill
+url: https://github.com/blotato/contentskills/tree/main/skills/viral-hooks
+shortDescription: Pick the strongest of 100 proven hook frameworks for a topic and platform, fill it in and offer three variations.
+submittedBy: "minnxdao"
+tags:
+  - writing
+  - content
+-->
+
+</details>
+
+<details>
+<summary><strong>Post Grader</strong></summary>
+
+Grade a social media post out of 10 on hook strength, curiosity, emotion, shareability and platform fit, with the top three fixes.
+
+- Source: https://github.com/blotato/contentskills/tree/main/skills/post-grader
+- Submitted by: minnxdao
+- Tags: writing, content
+
+<!-- surfmind:community-skill
+url: https://github.com/blotato/contentskills/tree/main/skills/post-grader
+shortDescription: Grade a social media post out of 10 on hook strength, curiosity, emotion, shareability and platform fit, with the top three fixes.
+submittedBy: "minnxdao"
+tags:
+  - writing
+  - content
 -->
 
 </details>
