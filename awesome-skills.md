@@ -69,6 +69,9 @@ Community-maintained SurfMind-compatible skills.
 | [Chart Designer](https://github.com/claude-office-skills/skills/tree/main/chart-designer) | claude-office-skills | minnxdao | Data & Analytics, Social & Content | Designs data visualizations, chart choices, dashboards, and chart configuration guidance. |  |
 | [Diagram Creator](https://github.com/claude-office-skills/skills/tree/main/diagram-creator) | claude-office-skills | minnxdao | Social & Content, Coding & Development | Creates text-based diagrams such as Mermaid, PlantUML, flowcharts, sequences, and architecture diagrams. |  |
 | [Suspicious Email](https://github.com/claude-office-skills/skills/tree/main/suspicious-email) | claude-office-skills | minnxdao | Security & Trust, Writing & Communication | Analyzes emails for phishing, scam indicators, impersonation, and security threats. |  |
+| [Stop Slop](https://github.com/hardikpandya/stop-slop/tree/main) | hardikpandya | minnxdao | Writing & Communication, Social & Content | Strip predictable AI writing patterns from prose, such as filler phrases, formulaic structures, passive voice and vague claims, with a scoring rubric. |  |
+| [Frontend Slides](https://github.com/zarazhangrui/frontend-slides/tree/main/plugins/frontend-slides/skills/frontend-slides) | zarazhangrui | minnxdao | Social & Content, Productivity | Build animated single file HTML slide decks from scratch, letting you pick a look from three visual style previews first. |  |
+| [Diagram Design](https://github.com/cathrynlavery/diagram-design/tree/main/skills/diagram-design) | cathrynlavery | minnxdao | Social & Content, Coding & Development | Create editorial quality diagrams as single HTML files with inline SVG, covering 54 types from architecture and flowcharts to timelines, Sankey and Wardley maps. |  |
 <!-- surfmind:awesome-table:end -->
 
 ## Entries
@@ -1301,6 +1304,66 @@ submittedBy: "minnxdao"
 tags:
   - security
   - writing
+-->
+
+</details>
+
+<details>
+<summary><strong>Stop Slop</strong></summary>
+
+Strip predictable AI writing patterns from prose, such as filler phrases, formulaic structures, passive voice and vague claims, with a scoring rubric.
+
+- Source: https://github.com/hardikpandya/stop-slop/tree/main
+- Submitted by: minnxdao
+- Tags: writing, content
+
+<!-- surfmind:community-skill
+url: https://github.com/hardikpandya/stop-slop/tree/main
+shortDescription: Strip predictable AI writing patterns from prose, such as filler phrases, formulaic structures, passive voice and vague claims, with a scoring rubric.
+submittedBy: "minnxdao"
+tags:
+  - writing
+  - content
+-->
+
+</details>
+
+<details>
+<summary><strong>Frontend Slides</strong></summary>
+
+Build animated single file HTML slide decks from scratch, letting you pick a look from three visual style previews first.
+
+- Source: https://github.com/zarazhangrui/frontend-slides/tree/main/plugins/frontend-slides/skills/frontend-slides
+- Submitted by: minnxdao
+- Tags: content, productivity
+
+<!-- surfmind:community-skill
+url: https://github.com/zarazhangrui/frontend-slides/tree/main/plugins/frontend-slides/skills/frontend-slides
+shortDescription: Build animated single file HTML slide decks from scratch, letting you pick a look from three visual style previews first.
+submittedBy: "minnxdao"
+tags:
+  - content
+  - productivity
+-->
+
+</details>
+
+<details>
+<summary><strong>Diagram Design</strong></summary>
+
+Create editorial quality diagrams as single HTML files with inline SVG, covering 54 types from architecture and flowcharts to timelines, Sankey and Wardley maps.
+
+- Source: https://github.com/cathrynlavery/diagram-design/tree/main/skills/diagram-design
+- Submitted by: minnxdao
+- Tags: content, code
+
+<!-- surfmind:community-skill
+url: https://github.com/cathrynlavery/diagram-design/tree/main/skills/diagram-design
+shortDescription: Create editorial quality diagrams as single HTML files with inline SVG, covering 54 types from architecture and flowcharts to timelines, Sankey and Wardley maps.
+submittedBy: "minnxdao"
+tags:
+  - content
+  - code
 -->
 
 </details>
