@@ -72,6 +72,12 @@ Community-maintained SurfMind-compatible skills.
 | [Stop Slop](https://github.com/hardikpandya/stop-slop/tree/main) | hardikpandya | minnxdao | Writing & Communication, Social & Content | Strip predictable AI writing patterns from prose, such as filler phrases, formulaic structures, passive voice and vague claims, with a scoring rubric. |  |
 | [Frontend Slides](https://github.com/zarazhangrui/frontend-slides/tree/main/plugins/frontend-slides/skills/frontend-slides) | zarazhangrui | minnxdao | Social & Content, Productivity | Build animated single file HTML slide decks from scratch, letting you pick a look from three visual style previews first. |  |
 | [Diagram Design](https://github.com/cathrynlavery/diagram-design/tree/main/skills/diagram-design) | cathrynlavery | minnxdao | Social & Content, Coding & Development | Create editorial quality diagrams as single HTML files with inline SVG, covering 54 types from architecture and flowcharts to timelines, Sankey and Wardley maps. |  |
+| [DeepRead](https://github.com/alirezarezvani/claude-skills/tree/main/research/deepread) | alirezarezvani | minnxdao | Learning & Tutoring, Reading & Research | Read a book, article or PDF closely to map its claims, evidence and assumptions, build a knowledge map, or learn it with the Feynman technique and recall questions. |  |
+| [BeHuman](https://github.com/alirezarezvani/claude-skills/tree/main/engineering/behuman/skills/behuman) | alirezarezvani | minnxdao | Writing & Communication | Make replies sound like a real person, direct and warm, by drafting a first instinct, critiquing it in a mirror pass and rewriting it without filler, lists or hedging. |  |
+| [Pre-mortem](https://github.com/alirezarezvani/claude-skills/tree/main/c-level-advisor/executive-mentor/skills/challenge) | alirezarezvani | minnxdao | Productivity | Pre-mortem a plan by assuming it failed in a year, then rate its assumptions, map vulnerabilities and dependencies, and test how reversible it is. |  |
+| [Hard Call](https://github.com/alirezarezvani/claude-skills/tree/main/c-level-advisor/executive-mentor/skills/hard-call) | alirezarezvani | minnxdao | Productivity, Career | Work through a decision where every option hurts, with a reversibility check, the 10/10/10 test, stakeholder mapping and a communication plan. |  |
+| [Business Name Fit](https://github.com/alirezarezvani/claude-skills/tree/main/marketing-skill/skills/business-name-fit) | alirezarezvani | minnxdao | Marketing & Sales | Check a company, brand or product name for pronunciation, unwanted meanings abroad, trust and distinctiveness before you commit, and suggest stronger names. |  |
+| [Meeting Analyzer](https://github.com/alirezarezvani/claude-skills/tree/main/project-management/skills/meeting-analyzer) | alirezarezvani | minnxdao | Productivity, Career | Analyze meeting transcripts for speaking ratio, filler words, directness, listening and facilitation, and report how you come across with evidence and growth tips. |  |
 <!-- surfmind:awesome-table:end -->
 
 ## Entries
@@ -1364,6 +1370,123 @@ submittedBy: "minnxdao"
 tags:
   - content
   - code
+-->
+
+</details>
+
+<details>
+<summary><strong>DeepRead</strong></summary>
+
+Read a book, article or PDF closely to map its claims, evidence and assumptions, build a knowledge map, or learn it with the Feynman technique and recall questions.
+
+- Source: https://github.com/alirezarezvani/claude-skills/tree/main/research/deepread
+- Submitted by: minnxdao
+- Tags: learning, research
+
+<!-- surfmind:community-skill
+url: https://github.com/alirezarezvani/claude-skills/tree/main/research/deepread
+shortDescription: Read a book, article or PDF closely to map its claims, evidence and assumptions, build a knowledge map, or learn it with the Feynman technique and recall questions.
+submittedBy: "minnxdao"
+tags:
+  - learning
+  - research
+-->
+
+</details>
+
+<details>
+<summary><strong>BeHuman</strong></summary>
+
+Make replies sound like a real person, direct and warm, by drafting a first instinct, critiquing it in a mirror pass and rewriting it without filler, lists or hedging.
+
+- Source: https://github.com/alirezarezvani/claude-skills/tree/main/engineering/behuman/skills/behuman
+- Submitted by: minnxdao
+- Tags: writing
+
+<!-- surfmind:community-skill
+url: https://github.com/alirezarezvani/claude-skills/tree/main/engineering/behuman/skills/behuman
+shortDescription: Make replies sound like a real person, direct and warm, by drafting a first instinct, critiquing it in a mirror pass and rewriting it without filler, lists or hedging.
+submittedBy: "minnxdao"
+tags:
+  - writing
+-->
+
+</details>
+
+<details>
+<summary><strong>Pre-mortem</strong></summary>
+
+Pre-mortem a plan by assuming it failed in a year, then rate its assumptions, map vulnerabilities and dependencies, and test how reversible it is.
+
+- Source: https://github.com/alirezarezvani/claude-skills/tree/main/c-level-advisor/executive-mentor/skills/challenge
+- Submitted by: minnxdao
+- Tags: productivity
+
+<!-- surfmind:community-skill
+url: https://github.com/alirezarezvani/claude-skills/tree/main/c-level-advisor/executive-mentor/skills/challenge
+shortDescription: Pre-mortem a plan by assuming it failed in a year, then rate its assumptions, map vulnerabilities and dependencies, and test how reversible it is.
+submittedBy: "minnxdao"
+tags:
+  - productivity
+-->
+
+</details>
+
+<details>
+<summary><strong>Hard Call</strong></summary>
+
+Work through a decision where every option hurts, with a reversibility check, the 10/10/10 test, stakeholder mapping and a communication plan.
+
+- Source: https://github.com/alirezarezvani/claude-skills/tree/main/c-level-advisor/executive-mentor/skills/hard-call
+- Submitted by: minnxdao
+- Tags: productivity, career
+
+<!-- surfmind:community-skill
+url: https://github.com/alirezarezvani/claude-skills/tree/main/c-level-advisor/executive-mentor/skills/hard-call
+shortDescription: Work through a decision where every option hurts, with a reversibility check, the 10/10/10 test, stakeholder mapping and a communication plan.
+submittedBy: "minnxdao"
+tags:
+  - productivity
+  - career
+-->
+
+</details>
+
+<details>
+<summary><strong>Business Name Fit</strong></summary>
+
+Check a company, brand or product name for pronunciation, unwanted meanings abroad, trust and distinctiveness before you commit, and suggest stronger names.
+
+- Source: https://github.com/alirezarezvani/claude-skills/tree/main/marketing-skill/skills/business-name-fit
+- Submitted by: minnxdao
+- Tags: marketing
+
+<!-- surfmind:community-skill
+url: https://github.com/alirezarezvani/claude-skills/tree/main/marketing-skill/skills/business-name-fit
+shortDescription: Check a company, brand or product name for pronunciation, unwanted meanings abroad, trust and distinctiveness before you commit, and suggest stronger names.
+submittedBy: "minnxdao"
+tags:
+  - marketing
+-->
+
+</details>
+
+<details>
+<summary><strong>Meeting Analyzer</strong></summary>
+
+Analyze meeting transcripts for speaking ratio, filler words, directness, listening and facilitation, and report how you come across with evidence and growth tips.
+
+- Source: https://github.com/alirezarezvani/claude-skills/tree/main/project-management/skills/meeting-analyzer
+- Submitted by: minnxdao
+- Tags: productivity, career
+
+<!-- surfmind:community-skill
+url: https://github.com/alirezarezvani/claude-skills/tree/main/project-management/skills/meeting-analyzer
+shortDescription: Analyze meeting transcripts for speaking ratio, filler words, directness, listening and facilitation, and report how you come across with evidence and growth tips.
+submittedBy: "minnxdao"
+tags:
+  - productivity
+  - career
 -->
 
 </details>
