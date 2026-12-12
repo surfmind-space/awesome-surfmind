@@ -90,6 +90,12 @@ Community-maintained SurfMind-compatible skills.
 | [Strategic Planning](https://github.com/ognjengt/founder-skills/tree/main/skills/strategic-planning) | ognjengt | minnxdao | Productivity, Marketing & Sales | Find the three highest impact next moves for growing your business, after a few questions about bottlenecks and opportunities. |  |
 | [Viral Hook Creator](https://github.com/ognjengt/founder-skills/tree/main/skills/viral-hook-creator) | ognjengt | minnxdao | Writing & Communication, Social & Content | Write attention grabbing openings for posts, threads and videos from proven psychological patterns and trigger words. |  |
 | [X Writer](https://github.com/ognjengt/founder-skills/tree/main/skills/x-writer) | ognjengt | minnxdao | Writing & Communication, Social & Content | Write engaging X posts and threads from proven formats and templates, matched to your own voice. |  |
+| [Blog Intro](https://github.com/Illyism/seo-skills/tree/main/content/intro) | Illyism | minnxdao | Writing & Communication, Social & Content | Write short blog post intros that match reader intent, show why the topic matters and tease what the article covers. |  |
+| [Blitz Copy](https://github.com/Illyism/seo-skills/tree/main/copywriting/blitz-copy) | Illyism | minnxdao | Writing & Communication, Marketing & Sales | Rewrite flat landing pages, headlines, cold emails and social hooks with the Hook, Spike and Payoff copywriting system. |  |
+| [Customer Journey](https://github.com/Illyism/seo-skills/tree/main/marketing/customer-journey) | Illyism | minnxdao | Marketing & Sales, Reading & Research | Map how customers discover and choose a product across Google, AI chatbots and social platforms, stage by stage, and what content to create for each. |  |
+| [Blitz SEO](https://github.com/Illyism/seo-skills/tree/main/seo/blitz-seo) | Illyism | minnxdao | Marketing & Sales | Plan a 30 day SEO sprint that focuses intent, internal links, proof and backlinks on one money page to push it into the top three. |  |
+| [Blog Refresher](https://github.com/Illyism/seo-skills/tree/main/seo/blog-refresher) | Illyism | minnxdao | Social & Content, Marketing & Sales | Refresh an existing blog post to outrank competitors with a six phase content audit and search results gap analysis. |  |
+| [SEO Title Optimization](https://github.com/Illyism/seo-skills/tree/main/seo/seo-title-optimization) | Illyism | minnxdao | Social & Content, Marketing & Sales | Audit and rewrite page titles and title tags for higher click through, no truncation and alignment with the H1. |  |
 <!-- surfmind:awesome-table:end -->
 
 ## Entries
@@ -1735,6 +1741,125 @@ submittedBy: "minnxdao"
 tags:
   - writing
   - content
+-->
+
+</details>
+
+<details>
+<summary><strong>Blog Intro</strong></summary>
+
+Write short blog post intros that match reader intent, show why the topic matters and tease what the article covers.
+
+- Source: https://github.com/Illyism/seo-skills/tree/main/content/intro
+- Submitted by: minnxdao
+- Tags: writing, content
+
+<!-- surfmind:community-skill
+url: https://github.com/Illyism/seo-skills/tree/main/content/intro
+shortDescription: Write short blog post intros that match reader intent, show why the topic matters and tease what the article covers.
+submittedBy: "minnxdao"
+tags:
+  - writing
+  - content
+-->
+
+</details>
+
+<details>
+<summary><strong>Blitz Copy</strong></summary>
+
+Rewrite flat landing pages, headlines, cold emails and social hooks with the Hook, Spike and Payoff copywriting system.
+
+- Source: https://github.com/Illyism/seo-skills/tree/main/copywriting/blitz-copy
+- Submitted by: minnxdao
+- Tags: writing, marketing
+
+<!-- surfmind:community-skill
+url: https://github.com/Illyism/seo-skills/tree/main/copywriting/blitz-copy
+shortDescription: Rewrite flat landing pages, headlines, cold emails and social hooks with the Hook, Spike and Payoff copywriting system.
+submittedBy: "minnxdao"
+tags:
+  - writing
+  - marketing
+-->
+
+</details>
+
+<details>
+<summary><strong>Customer Journey</strong></summary>
+
+Map how customers discover and choose a product across Google, AI chatbots and social platforms, stage by stage, and what content to create for each.
+
+- Source: https://github.com/Illyism/seo-skills/tree/main/marketing/customer-journey
+- Submitted by: minnxdao
+- Tags: marketing, research
+
+<!-- surfmind:community-skill
+url: https://github.com/Illyism/seo-skills/tree/main/marketing/customer-journey
+shortDescription: Map how customers discover and choose a product across Google, AI chatbots and social platforms, stage by stage, and what content to create for each.
+submittedBy: "minnxdao"
+tags:
+  - marketing
+  - research
+-->
+
+</details>
+
+<details>
+<summary><strong>Blitz SEO</strong></summary>
+
+Plan a 30 day SEO sprint that focuses intent, internal links, proof and backlinks on one money page to push it into the top three.
+
+- Source: https://github.com/Illyism/seo-skills/tree/main/seo/blitz-seo
+- Submitted by: minnxdao
+- Tags: marketing
+
+<!-- surfmind:community-skill
+url: https://github.com/Illyism/seo-skills/tree/main/seo/blitz-seo
+shortDescription: Plan a 30 day SEO sprint that focuses intent, internal links, proof and backlinks on one money page to push it into the top three.
+submittedBy: "minnxdao"
+tags:
+  - marketing
+-->
+
+</details>
+
+<details>
+<summary><strong>Blog Refresher</strong></summary>
+
+Refresh an existing blog post to outrank competitors with a six phase content audit and search results gap analysis.
+
+- Source: https://github.com/Illyism/seo-skills/tree/main/seo/blog-refresher
+- Submitted by: minnxdao
+- Tags: content, marketing
+
+<!-- surfmind:community-skill
+url: https://github.com/Illyism/seo-skills/tree/main/seo/blog-refresher
+shortDescription: Refresh an existing blog post to outrank competitors with a six phase content audit and search results gap analysis.
+submittedBy: "minnxdao"
+tags:
+  - content
+  - marketing
+-->
+
+</details>
+
+<details>
+<summary><strong>SEO Title Optimization</strong></summary>
+
+Audit and rewrite page titles and title tags for higher click through, no truncation and alignment with the H1.
+
+- Source: https://github.com/Illyism/seo-skills/tree/main/seo/seo-title-optimization
+- Submitted by: minnxdao
+- Tags: content, marketing
+
+<!-- surfmind:community-skill
+url: https://github.com/Illyism/seo-skills/tree/main/seo/seo-title-optimization
+shortDescription: Audit and rewrite page titles and title tags for higher click through, no truncation and alignment with the H1.
+submittedBy: "minnxdao"
+tags:
+  - content
+  - marketing
 -->
 
 </details>
