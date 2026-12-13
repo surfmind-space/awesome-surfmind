@@ -98,6 +98,17 @@ Community-maintained SurfMind-compatible skills.
 | [SEO Title Optimization](https://github.com/Illyism/seo-skills/tree/main/seo/seo-title-optimization) | Illyism | minnxdao | Social & Content, Marketing & Sales | Audit and rewrite page titles and title tags for higher click through, no truncation and alignment with the H1. |  |
 | [Viral Hooks](https://github.com/blotato/contentskills/tree/main/skills/viral-hooks) | blotato | minnxdao | Writing & Communication, Social & Content | Pick the strongest of 100 proven hook frameworks for a topic and platform, fill it in and offer three variations. |  |
 | [Post Grader](https://github.com/blotato/contentskills/tree/main/skills/post-grader) | blotato | minnxdao | Writing & Communication, Social & Content | Grade a social media post out of 10 on hook strength, curiosity, emotion, shareability and platform fit, with the top three fixes. |  |
+| [Hook Generator](https://github.com/charlie947/social-media-skills/tree/main/skills/hook-generator) | charlie947 | minnxdao | Writing & Communication, Social & Content | Write scroll stopping opening lines for LinkedIn posts, with several options in different hook styles to pick from. |  |
+| [Post Formatter](https://github.com/charlie947/social-media-skills/tree/main/skills/post-formatter) | charlie947 | minnxdao | Writing & Communication, Social & Content | Reformat a draft into a clean, readable LinkedIn layout with short paragraphs, white space and a strong first line. |  |
+| [Post Scorer](https://github.com/charlie947/social-media-skills/tree/main/skills/post-scorer) | charlie947 | minnxdao | Writing & Communication, Social & Content | Score a LinkedIn draft before you publish on hook, structure, voice and likely engagement, with concrete fixes. |  |
+| [Pinned Comment](https://github.com/charlie947/social-media-skills/tree/main/skills/pinned-comment) | charlie947 | minnxdao | Writing & Communication, Social & Content | Write a deadpan pinned first comment for a LinkedIn post, plus a matching image prompt to go with it. |  |
+| [Quote Post](https://github.com/charlie947/social-media-skills/tree/main/skills/quote-post) | charlie947 | minnxdao | Social & Content | Turn an idea into shareable quote options and an image prompt for a branded quote card. |  |
+| [Gemini Carousel](https://github.com/charlie947/social-media-skills/tree/main/skills/gemini-carousel) | charlie947 | minnxdao | Social & Content, Marketing & Sales | Turn source content into a slide by slide LinkedIn carousel brief, then write an image prompt for every slide. |  |
+| [Gemini Infographic](https://github.com/charlie947/social-media-skills/tree/main/skills/gemini-infographic) | charlie947 | minnxdao | Social & Content | Turn a post or idea into an infographic brief and a ready to paste image generation prompt. |  |
+| [YouTube Thumbnail](https://github.com/charlie947/social-media-skills/tree/main/skills/youtube-thumbnail) | charlie947 | minnxdao | Social & Content, Marketing & Sales | Develop YouTube thumbnail concepts from a video title and write image prompts for the strongest ones. |  |
+| [Niche Research](https://github.com/charlie947/social-media-skills/tree/main/skills/niche-research) | charlie947 | minnxdao | Reading & Research, Social & Content | Find the past week's news and stories in your niche and turn them into post angles worth writing about. |  |
+| [Content Matrix](https://github.com/charlie947/social-media-skills/tree/main/skills/content-matrix) | charlie947 | minnxdao | Social & Content, Marketing & Sales | Build a content plan that crosses your topic pillars with post formats, giving a grid of ready post ideas. |  |
+| [Profile Optimizer](https://github.com/charlie947/social-media-skills/tree/main/skills/profile-optimizer) | charlie947 | minnxdao | Writing & Communication, Career | Rewrite your LinkedIn headline, about section and featured items around your audience and point of view. |  |
 <!-- surfmind:awesome-table:end -->
 
 ## Entries
@@ -1902,6 +1913,224 @@ submittedBy: "minnxdao"
 tags:
   - writing
   - content
+-->
+
+</details>
+
+<details>
+<summary><strong>Hook Generator</strong></summary>
+
+Write scroll stopping opening lines for LinkedIn posts, with several options in different hook styles to pick from.
+
+- Source: https://github.com/charlie947/social-media-skills/tree/main/skills/hook-generator
+- Submitted by: minnxdao
+- Tags: writing, content
+
+<!-- surfmind:community-skill
+url: https://github.com/charlie947/social-media-skills/tree/main/skills/hook-generator
+shortDescription: Write scroll stopping opening lines for LinkedIn posts, with several options in different hook styles to pick from.
+submittedBy: "minnxdao"
+tags:
+  - writing
+  - content
+-->
+
+</details>
+
+<details>
+<summary><strong>Post Formatter</strong></summary>
+
+Reformat a draft into a clean, readable LinkedIn layout with short paragraphs, white space and a strong first line.
+
+- Source: https://github.com/charlie947/social-media-skills/tree/main/skills/post-formatter
+- Submitted by: minnxdao
+- Tags: writing, content
+
+<!-- surfmind:community-skill
+url: https://github.com/charlie947/social-media-skills/tree/main/skills/post-formatter
+shortDescription: Reformat a draft into a clean, readable LinkedIn layout with short paragraphs, white space and a strong first line.
+submittedBy: "minnxdao"
+tags:
+  - writing
+  - content
+-->
+
+</details>
+
+<details>
+<summary><strong>Post Scorer</strong></summary>
+
+Score a LinkedIn draft before you publish on hook, structure, voice and likely engagement, with concrete fixes.
+
+- Source: https://github.com/charlie947/social-media-skills/tree/main/skills/post-scorer
+- Submitted by: minnxdao
+- Tags: writing, content
+
+<!-- surfmind:community-skill
+url: https://github.com/charlie947/social-media-skills/tree/main/skills/post-scorer
+shortDescription: Score a LinkedIn draft before you publish on hook, structure, voice and likely engagement, with concrete fixes.
+submittedBy: "minnxdao"
+tags:
+  - writing
+  - content
+-->
+
+</details>
+
+<details>
+<summary><strong>Pinned Comment</strong></summary>
+
+Write a deadpan pinned first comment for a LinkedIn post, plus a matching image prompt to go with it.
+
+- Source: https://github.com/charlie947/social-media-skills/tree/main/skills/pinned-comment
+- Submitted by: minnxdao
+- Tags: writing, content
+
+<!-- surfmind:community-skill
+url: https://github.com/charlie947/social-media-skills/tree/main/skills/pinned-comment
+shortDescription: Write a deadpan pinned first comment for a LinkedIn post, plus a matching image prompt to go with it.
+submittedBy: "minnxdao"
+tags:
+  - writing
+  - content
+-->
+
+</details>
+
+<details>
+<summary><strong>Quote Post</strong></summary>
+
+Turn an idea into shareable quote options and an image prompt for a branded quote card.
+
+- Source: https://github.com/charlie947/social-media-skills/tree/main/skills/quote-post
+- Submitted by: minnxdao
+- Tags: content
+
+<!-- surfmind:community-skill
+url: https://github.com/charlie947/social-media-skills/tree/main/skills/quote-post
+shortDescription: Turn an idea into shareable quote options and an image prompt for a branded quote card.
+submittedBy: "minnxdao"
+tags:
+  - content
+-->
+
+</details>
+
+<details>
+<summary><strong>Gemini Carousel</strong></summary>
+
+Turn source content into a slide by slide LinkedIn carousel brief, then write an image prompt for every slide.
+
+- Source: https://github.com/charlie947/social-media-skills/tree/main/skills/gemini-carousel
+- Submitted by: minnxdao
+- Tags: content, marketing
+
+<!-- surfmind:community-skill
+url: https://github.com/charlie947/social-media-skills/tree/main/skills/gemini-carousel
+shortDescription: Turn source content into a slide by slide LinkedIn carousel brief, then write an image prompt for every slide.
+submittedBy: "minnxdao"
+tags:
+  - content
+  - marketing
+-->
+
+</details>
+
+<details>
+<summary><strong>Gemini Infographic</strong></summary>
+
+Turn a post or idea into an infographic brief and a ready to paste image generation prompt.
+
+- Source: https://github.com/charlie947/social-media-skills/tree/main/skills/gemini-infographic
+- Submitted by: minnxdao
+- Tags: content
+
+<!-- surfmind:community-skill
+url: https://github.com/charlie947/social-media-skills/tree/main/skills/gemini-infographic
+shortDescription: Turn a post or idea into an infographic brief and a ready to paste image generation prompt.
+submittedBy: "minnxdao"
+tags:
+  - content
+-->
+
+</details>
+
+<details>
+<summary><strong>YouTube Thumbnail</strong></summary>
+
+Develop YouTube thumbnail concepts from a video title and write image prompts for the strongest ones.
+
+- Source: https://github.com/charlie947/social-media-skills/tree/main/skills/youtube-thumbnail
+- Submitted by: minnxdao
+- Tags: content, marketing
+
+<!-- surfmind:community-skill
+url: https://github.com/charlie947/social-media-skills/tree/main/skills/youtube-thumbnail
+shortDescription: Develop YouTube thumbnail concepts from a video title and write image prompts for the strongest ones.
+submittedBy: "minnxdao"
+tags:
+  - content
+  - marketing
+-->
+
+</details>
+
+<details>
+<summary><strong>Niche Research</strong></summary>
+
+Find the past week's news and stories in your niche and turn them into post angles worth writing about.
+
+- Source: https://github.com/charlie947/social-media-skills/tree/main/skills/niche-research
+- Submitted by: minnxdao
+- Tags: research, content
+
+<!-- surfmind:community-skill
+url: https://github.com/charlie947/social-media-skills/tree/main/skills/niche-research
+shortDescription: Find the past week's news and stories in your niche and turn them into post angles worth writing about.
+submittedBy: "minnxdao"
+tags:
+  - research
+  - content
+-->
+
+</details>
+
+<details>
+<summary><strong>Content Matrix</strong></summary>
+
+Build a content plan that crosses your topic pillars with post formats, giving a grid of ready post ideas.
+
+- Source: https://github.com/charlie947/social-media-skills/tree/main/skills/content-matrix
+- Submitted by: minnxdao
+- Tags: content, marketing
+
+<!-- surfmind:community-skill
+url: https://github.com/charlie947/social-media-skills/tree/main/skills/content-matrix
+shortDescription: Build a content plan that crosses your topic pillars with post formats, giving a grid of ready post ideas.
+submittedBy: "minnxdao"
+tags:
+  - content
+  - marketing
+-->
+
+</details>
+
+<details>
+<summary><strong>Profile Optimizer</strong></summary>
+
+Rewrite your LinkedIn headline, about section and featured items around your audience and point of view.
+
+- Source: https://github.com/charlie947/social-media-skills/tree/main/skills/profile-optimizer
+- Submitted by: minnxdao
+- Tags: writing, career
+
+<!-- surfmind:community-skill
+url: https://github.com/charlie947/social-media-skills/tree/main/skills/profile-optimizer
+shortDescription: Rewrite your LinkedIn headline, about section and featured items around your audience and point of view.
+submittedBy: "minnxdao"
+tags:
+  - writing
+  - career
 -->
 
 </details>
