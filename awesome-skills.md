@@ -69,6 +69,46 @@ Community-maintained SurfMind-compatible skills.
 | [Chart Designer](https://github.com/claude-office-skills/skills/tree/main/chart-designer) | claude-office-skills | minnxdao | Data & Analytics, Social & Content | Designs data visualizations, chart choices, dashboards, and chart configuration guidance. |  |
 | [Diagram Creator](https://github.com/claude-office-skills/skills/tree/main/diagram-creator) | claude-office-skills | minnxdao | Social & Content, Coding & Development | Creates text-based diagrams such as Mermaid, PlantUML, flowcharts, sequences, and architecture diagrams. |  |
 | [Suspicious Email](https://github.com/claude-office-skills/skills/tree/main/suspicious-email) | claude-office-skills | minnxdao | Security & Trust, Writing & Communication | Analyzes emails for phishing, scam indicators, impersonation, and security threats. |  |
+| [Stop Slop](https://github.com/hardikpandya/stop-slop/tree/main) | hardikpandya | minnxdao | Writing & Communication, Social & Content | Strip predictable AI writing patterns from prose, such as filler phrases, formulaic structures, passive voice and vague claims, with a scoring rubric. |  |
+| [Frontend Slides](https://github.com/zarazhangrui/frontend-slides/tree/main/plugins/frontend-slides/skills/frontend-slides) | zarazhangrui | minnxdao | Social & Content, Productivity | Build animated single file HTML slide decks from scratch, letting you pick a look from three visual style previews first. |  |
+| [Diagram Design](https://github.com/cathrynlavery/diagram-design/tree/main/skills/diagram-design) | cathrynlavery | minnxdao | Social & Content, Coding & Development | Create editorial quality diagrams as single HTML files with inline SVG, covering 54 types from architecture and flowcharts to timelines, Sankey and Wardley maps. |  |
+| [DeepRead](https://github.com/alirezarezvani/claude-skills/tree/main/research/deepread) | alirezarezvani | minnxdao | Learning & Tutoring, Reading & Research | Read a book, article or PDF closely to map its claims, evidence and assumptions, build a knowledge map, or learn it with the Feynman technique and recall questions. |  |
+| [BeHuman](https://github.com/alirezarezvani/claude-skills/tree/main/engineering/behuman/skills/behuman) | alirezarezvani | minnxdao | Writing & Communication | Make replies sound like a real person, direct and warm, by drafting a first instinct, critiquing it in a mirror pass and rewriting it without filler, lists or hedging. |  |
+| [Pre-mortem](https://github.com/alirezarezvani/claude-skills/tree/main/c-level-advisor/executive-mentor/skills/challenge) | alirezarezvani | minnxdao | Productivity | Pre-mortem a plan by assuming it failed in a year, then rate its assumptions, map vulnerabilities and dependencies, and test how reversible it is. |  |
+| [Hard Call](https://github.com/alirezarezvani/claude-skills/tree/main/c-level-advisor/executive-mentor/skills/hard-call) | alirezarezvani | minnxdao | Productivity, Career | Work through a decision where every option hurts, with a reversibility check, the 10/10/10 test, stakeholder mapping and a communication plan. |  |
+| [Business Name Fit](https://github.com/alirezarezvani/claude-skills/tree/main/marketing-skill/skills/business-name-fit) | alirezarezvani | minnxdao | Marketing & Sales | Check a company, brand or product name for pronunciation, unwanted meanings abroad, trust and distinctiveness before you commit, and suggest stronger names. |  |
+| [Meeting Analyzer](https://github.com/alirezarezvani/claude-skills/tree/main/project-management/skills/meeting-analyzer) | alirezarezvani | minnxdao | Productivity, Career | Analyze meeting transcripts for speaking ratio, filler words, directness, listening and facilitation, and report how you come across with evidence and growth tips. |  |
+| [Brand Copywriter](https://github.com/ognjengt/founder-skills/tree/main/skills/brand-copywriter) | ognjengt | minnxdao | Writing & Communication, Marketing & Sales | Write ads, landing pages, sales pages, email sequences and product descriptions with proven copywriting frameworks. |  |
+| [Competitor Intel](https://github.com/ognjengt/founder-skills/tree/main/skills/competitor-intel) | ognjengt | minnxdao | Reading & Research, Marketing & Sales | Research competitors on the web for verified business metrics, leverage points you can exploit and the moves they are likely to make next. |  |
+| [CRO Optimization](https://github.com/ognjengt/founder-skills/tree/main/skills/cro-optimization) | ognjengt | minnxdao | Marketing & Sales | Audit a landing page against proven conversion principles and get a report of fixes that raise signups and sales. |  |
+| [Go To Market Plan](https://github.com/ognjengt/founder-skills/tree/main/skills/go-to-market-plan) | ognjengt | minnxdao | Marketing & Sales, Productivity | Get the three best go to market strategies for your stage, product and market, after a few diagnostic questions. |  |
+| [LinkedIn Writer](https://github.com/ognjengt/founder-skills/tree/main/skills/linkedin-writer) | ognjengt | minnxdao | Writing & Communication, Social & Content | Write engaging LinkedIn posts from proven formats and templates, matched to your own voice. |  |
+| [Marketing Idea Matcher](https://github.com/ognjengt/founder-skills/tree/main/skills/marketing-ideas) | ognjengt | minnxdao | Marketing & Sales | Match your business against a database of 170+ proven marketing strategies and get the ideas that fit it best. |  |
+| [Outreach Specialist](https://github.com/ognjengt/founder-skills/tree/main/skills/outreach-specialist) | ognjengt | minnxdao | Writing & Communication, Marketing & Sales | Write personalized cold emails, LinkedIn DMs and follow up sequences that get replies and book calls. |  |
+| [Product Hunt Launch Plan](https://github.com/ognjengt/founder-skills/tree/main/skills/product-hunt-launch-plan) | ognjengt | minnxdao | Marketing & Sales | Build a personalized, step by step Product Hunt launch plan and checklist aimed at ranking first on launch day. |  |
+| [SOP Creator](https://github.com/ognjengt/founder-skills/tree/main/skills/sop-creator) | ognjengt | minnxdao | Productivity | Turn a repeatable business process into a detailed standard operating procedure with clear steps, roles and checks. |  |
+| [Strategic Planning](https://github.com/ognjengt/founder-skills/tree/main/skills/strategic-planning) | ognjengt | minnxdao | Productivity, Marketing & Sales | Find the three highest impact next moves for growing your business, after a few questions about bottlenecks and opportunities. |  |
+| [Viral Hook Creator](https://github.com/ognjengt/founder-skills/tree/main/skills/viral-hook-creator) | ognjengt | minnxdao | Writing & Communication, Social & Content | Write attention grabbing openings for posts, threads and videos from proven psychological patterns and trigger words. |  |
+| [X Writer](https://github.com/ognjengt/founder-skills/tree/main/skills/x-writer) | ognjengt | minnxdao | Writing & Communication, Social & Content | Write engaging X posts and threads from proven formats and templates, matched to your own voice. |  |
+| [Blog Intro](https://github.com/Illyism/seo-skills/tree/main/content/intro) | Illyism | minnxdao | Writing & Communication, Social & Content | Write short blog post intros that match reader intent, show why the topic matters and tease what the article covers. |  |
+| [Blitz Copy](https://github.com/Illyism/seo-skills/tree/main/copywriting/blitz-copy) | Illyism | minnxdao | Writing & Communication, Marketing & Sales | Rewrite flat landing pages, headlines, cold emails and social hooks with the Hook, Spike and Payoff copywriting system. |  |
+| [Customer Journey](https://github.com/Illyism/seo-skills/tree/main/marketing/customer-journey) | Illyism | minnxdao | Marketing & Sales, Reading & Research | Map how customers discover and choose a product across Google, AI chatbots and social platforms, stage by stage, and what content to create for each. |  |
+| [Blitz SEO](https://github.com/Illyism/seo-skills/tree/main/seo/blitz-seo) | Illyism | minnxdao | Marketing & Sales | Plan a 30 day SEO sprint that focuses intent, internal links, proof and backlinks on one money page to push it into the top three. |  |
+| [Blog Refresher](https://github.com/Illyism/seo-skills/tree/main/seo/blog-refresher) | Illyism | minnxdao | Social & Content, Marketing & Sales | Refresh an existing blog post to outrank competitors with a six phase content audit and search results gap analysis. |  |
+| [SEO Title Optimization](https://github.com/Illyism/seo-skills/tree/main/seo/seo-title-optimization) | Illyism | minnxdao | Social & Content, Marketing & Sales | Audit and rewrite page titles and title tags for higher click through, no truncation and alignment with the H1. |  |
+| [Viral Hooks](https://github.com/blotato/contentskills/tree/main/skills/viral-hooks) | blotato | minnxdao | Writing & Communication, Social & Content | Pick the strongest of 100 proven hook frameworks for a topic and platform, fill it in and offer three variations. |  |
+| [Post Grader](https://github.com/blotato/contentskills/tree/main/skills/post-grader) | blotato | minnxdao | Writing & Communication, Social & Content | Grade a social media post out of 10 on hook strength, curiosity, emotion, shareability and platform fit, with the top three fixes. |  |
+| [Hook Generator](https://github.com/charlie947/social-media-skills/tree/main/skills/hook-generator) | charlie947 | minnxdao | Writing & Communication, Social & Content | Write scroll stopping opening lines for LinkedIn posts, with several options in different hook styles to pick from. |  |
+| [Post Formatter](https://github.com/charlie947/social-media-skills/tree/main/skills/post-formatter) | charlie947 | minnxdao | Writing & Communication, Social & Content | Reformat a draft into a clean, readable LinkedIn layout with short paragraphs, white space and a strong first line. |  |
+| [Post Scorer](https://github.com/charlie947/social-media-skills/tree/main/skills/post-scorer) | charlie947 | minnxdao | Writing & Communication, Social & Content | Score a LinkedIn draft before you publish on hook, structure, voice and likely engagement, with concrete fixes. |  |
+| [Pinned Comment](https://github.com/charlie947/social-media-skills/tree/main/skills/pinned-comment) | charlie947 | minnxdao | Writing & Communication, Social & Content | Write a deadpan pinned first comment for a LinkedIn post, plus a matching image prompt to go with it. |  |
+| [Quote Post](https://github.com/charlie947/social-media-skills/tree/main/skills/quote-post) | charlie947 | minnxdao | Social & Content | Turn an idea into shareable quote options and an image prompt for a branded quote card. |  |
+| [Gemini Carousel](https://github.com/charlie947/social-media-skills/tree/main/skills/gemini-carousel) | charlie947 | minnxdao | Social & Content, Marketing & Sales | Turn source content into a slide by slide LinkedIn carousel brief, then write an image prompt for every slide. |  |
+| [Gemini Infographic](https://github.com/charlie947/social-media-skills/tree/main/skills/gemini-infographic) | charlie947 | minnxdao | Social & Content | Turn a post or idea into an infographic brief and a ready to paste image generation prompt. |  |
+| [YouTube Thumbnail](https://github.com/charlie947/social-media-skills/tree/main/skills/youtube-thumbnail) | charlie947 | minnxdao | Social & Content, Marketing & Sales | Develop YouTube thumbnail concepts from a video title and write image prompts for the strongest ones. |  |
+| [Niche Research](https://github.com/charlie947/social-media-skills/tree/main/skills/niche-research) | charlie947 | minnxdao | Reading & Research, Social & Content | Find the past week's news and stories in your niche and turn them into post angles worth writing about. |  |
+| [Content Matrix](https://github.com/charlie947/social-media-skills/tree/main/skills/content-matrix) | charlie947 | minnxdao | Social & Content, Marketing & Sales | Build a content plan that crosses your topic pillars with post formats, giving a grid of ready post ideas. |  |
+| [Profile Optimizer](https://github.com/charlie947/social-media-skills/tree/main/skills/profile-optimizer) | charlie947 | minnxdao | Writing & Communication, Career | Rewrite your LinkedIn headline, about section and featured items around your audience and point of view. |  |
 <!-- surfmind:awesome-table:end -->
 
 ## Entries
@@ -1301,6 +1341,796 @@ submittedBy: "minnxdao"
 tags:
   - security
   - writing
+-->
+
+</details>
+
+<details>
+<summary><strong>Stop Slop</strong></summary>
+
+Strip predictable AI writing patterns from prose, such as filler phrases, formulaic structures, passive voice and vague claims, with a scoring rubric.
+
+- Source: https://github.com/hardikpandya/stop-slop/tree/main
+- Submitted by: minnxdao
+- Tags: writing, content
+
+<!-- surfmind:community-skill
+url: https://github.com/hardikpandya/stop-slop/tree/main
+shortDescription: Strip predictable AI writing patterns from prose, such as filler phrases, formulaic structures, passive voice and vague claims, with a scoring rubric.
+submittedBy: "minnxdao"
+tags:
+  - writing
+  - content
+-->
+
+</details>
+
+<details>
+<summary><strong>Frontend Slides</strong></summary>
+
+Build animated single file HTML slide decks from scratch, letting you pick a look from three visual style previews first.
+
+- Source: https://github.com/zarazhangrui/frontend-slides/tree/main/plugins/frontend-slides/skills/frontend-slides
+- Submitted by: minnxdao
+- Tags: content, productivity
+
+<!-- surfmind:community-skill
+url: https://github.com/zarazhangrui/frontend-slides/tree/main/plugins/frontend-slides/skills/frontend-slides
+shortDescription: Build animated single file HTML slide decks from scratch, letting you pick a look from three visual style previews first.
+submittedBy: "minnxdao"
+tags:
+  - content
+  - productivity
+-->
+
+</details>
+
+<details>
+<summary><strong>Diagram Design</strong></summary>
+
+Create editorial quality diagrams as single HTML files with inline SVG, covering 54 types from architecture and flowcharts to timelines, Sankey and Wardley maps.
+
+- Source: https://github.com/cathrynlavery/diagram-design/tree/main/skills/diagram-design
+- Submitted by: minnxdao
+- Tags: content, code
+
+<!-- surfmind:community-skill
+url: https://github.com/cathrynlavery/diagram-design/tree/main/skills/diagram-design
+shortDescription: Create editorial quality diagrams as single HTML files with inline SVG, covering 54 types from architecture and flowcharts to timelines, Sankey and Wardley maps.
+submittedBy: "minnxdao"
+tags:
+  - content
+  - code
+-->
+
+</details>
+
+<details>
+<summary><strong>DeepRead</strong></summary>
+
+Read a book, article or PDF closely to map its claims, evidence and assumptions, build a knowledge map, or learn it with the Feynman technique and recall questions.
+
+- Source: https://github.com/alirezarezvani/claude-skills/tree/main/research/deepread
+- Submitted by: minnxdao
+- Tags: learning, research
+
+<!-- surfmind:community-skill
+url: https://github.com/alirezarezvani/claude-skills/tree/main/research/deepread
+shortDescription: Read a book, article or PDF closely to map its claims, evidence and assumptions, build a knowledge map, or learn it with the Feynman technique and recall questions.
+submittedBy: "minnxdao"
+tags:
+  - learning
+  - research
+-->
+
+</details>
+
+<details>
+<summary><strong>BeHuman</strong></summary>
+
+Make replies sound like a real person, direct and warm, by drafting a first instinct, critiquing it in a mirror pass and rewriting it without filler, lists or hedging.
+
+- Source: https://github.com/alirezarezvani/claude-skills/tree/main/engineering/behuman/skills/behuman
+- Submitted by: minnxdao
+- Tags: writing
+
+<!-- surfmind:community-skill
+url: https://github.com/alirezarezvani/claude-skills/tree/main/engineering/behuman/skills/behuman
+shortDescription: Make replies sound like a real person, direct and warm, by drafting a first instinct, critiquing it in a mirror pass and rewriting it without filler, lists or hedging.
+submittedBy: "minnxdao"
+tags:
+  - writing
+-->
+
+</details>
+
+<details>
+<summary><strong>Pre-mortem</strong></summary>
+
+Pre-mortem a plan by assuming it failed in a year, then rate its assumptions, map vulnerabilities and dependencies, and test how reversible it is.
+
+- Source: https://github.com/alirezarezvani/claude-skills/tree/main/c-level-advisor/executive-mentor/skills/challenge
+- Submitted by: minnxdao
+- Tags: productivity
+
+<!-- surfmind:community-skill
+url: https://github.com/alirezarezvani/claude-skills/tree/main/c-level-advisor/executive-mentor/skills/challenge
+shortDescription: Pre-mortem a plan by assuming it failed in a year, then rate its assumptions, map vulnerabilities and dependencies, and test how reversible it is.
+submittedBy: "minnxdao"
+tags:
+  - productivity
+-->
+
+</details>
+
+<details>
+<summary><strong>Hard Call</strong></summary>
+
+Work through a decision where every option hurts, with a reversibility check, the 10/10/10 test, stakeholder mapping and a communication plan.
+
+- Source: https://github.com/alirezarezvani/claude-skills/tree/main/c-level-advisor/executive-mentor/skills/hard-call
+- Submitted by: minnxdao
+- Tags: productivity, career
+
+<!-- surfmind:community-skill
+url: https://github.com/alirezarezvani/claude-skills/tree/main/c-level-advisor/executive-mentor/skills/hard-call
+shortDescription: Work through a decision where every option hurts, with a reversibility check, the 10/10/10 test, stakeholder mapping and a communication plan.
+submittedBy: "minnxdao"
+tags:
+  - productivity
+  - career
+-->
+
+</details>
+
+<details>
+<summary><strong>Business Name Fit</strong></summary>
+
+Check a company, brand or product name for pronunciation, unwanted meanings abroad, trust and distinctiveness before you commit, and suggest stronger names.
+
+- Source: https://github.com/alirezarezvani/claude-skills/tree/main/marketing-skill/skills/business-name-fit
+- Submitted by: minnxdao
+- Tags: marketing
+
+<!-- surfmind:community-skill
+url: https://github.com/alirezarezvani/claude-skills/tree/main/marketing-skill/skills/business-name-fit
+shortDescription: Check a company, brand or product name for pronunciation, unwanted meanings abroad, trust and distinctiveness before you commit, and suggest stronger names.
+submittedBy: "minnxdao"
+tags:
+  - marketing
+-->
+
+</details>
+
+<details>
+<summary><strong>Meeting Analyzer</strong></summary>
+
+Analyze meeting transcripts for speaking ratio, filler words, directness, listening and facilitation, and report how you come across with evidence and growth tips.
+
+- Source: https://github.com/alirezarezvani/claude-skills/tree/main/project-management/skills/meeting-analyzer
+- Submitted by: minnxdao
+- Tags: productivity, career
+
+<!-- surfmind:community-skill
+url: https://github.com/alirezarezvani/claude-skills/tree/main/project-management/skills/meeting-analyzer
+shortDescription: Analyze meeting transcripts for speaking ratio, filler words, directness, listening and facilitation, and report how you come across with evidence and growth tips.
+submittedBy: "minnxdao"
+tags:
+  - productivity
+  - career
+-->
+
+</details>
+
+<details>
+<summary><strong>Brand Copywriter</strong></summary>
+
+Write ads, landing pages, sales pages, email sequences and product descriptions with proven copywriting frameworks.
+
+- Source: https://github.com/ognjengt/founder-skills/tree/main/skills/brand-copywriter
+- Submitted by: minnxdao
+- Tags: writing, marketing
+
+<!-- surfmind:community-skill
+url: https://github.com/ognjengt/founder-skills/tree/main/skills/brand-copywriter
+shortDescription: Write ads, landing pages, sales pages, email sequences and product descriptions with proven copywriting frameworks.
+submittedBy: "minnxdao"
+tags:
+  - writing
+  - marketing
+-->
+
+</details>
+
+<details>
+<summary><strong>Competitor Intel</strong></summary>
+
+Research competitors on the web for verified business metrics, leverage points you can exploit and the moves they are likely to make next.
+
+- Source: https://github.com/ognjengt/founder-skills/tree/main/skills/competitor-intel
+- Submitted by: minnxdao
+- Tags: research, marketing
+
+<!-- surfmind:community-skill
+url: https://github.com/ognjengt/founder-skills/tree/main/skills/competitor-intel
+shortDescription: Research competitors on the web for verified business metrics, leverage points you can exploit and the moves they are likely to make next.
+submittedBy: "minnxdao"
+tags:
+  - research
+  - marketing
+-->
+
+</details>
+
+<details>
+<summary><strong>CRO Optimization</strong></summary>
+
+Audit a landing page against proven conversion principles and get a report of fixes that raise signups and sales.
+
+- Source: https://github.com/ognjengt/founder-skills/tree/main/skills/cro-optimization
+- Submitted by: minnxdao
+- Tags: marketing
+
+<!-- surfmind:community-skill
+url: https://github.com/ognjengt/founder-skills/tree/main/skills/cro-optimization
+shortDescription: Audit a landing page against proven conversion principles and get a report of fixes that raise signups and sales.
+submittedBy: "minnxdao"
+tags:
+  - marketing
+-->
+
+</details>
+
+<details>
+<summary><strong>Go To Market Plan</strong></summary>
+
+Get the three best go to market strategies for your stage, product and market, after a few diagnostic questions.
+
+- Source: https://github.com/ognjengt/founder-skills/tree/main/skills/go-to-market-plan
+- Submitted by: minnxdao
+- Tags: marketing, productivity
+
+<!-- surfmind:community-skill
+url: https://github.com/ognjengt/founder-skills/tree/main/skills/go-to-market-plan
+shortDescription: Get the three best go to market strategies for your stage, product and market, after a few diagnostic questions.
+submittedBy: "minnxdao"
+tags:
+  - marketing
+  - productivity
+-->
+
+</details>
+
+<details>
+<summary><strong>LinkedIn Writer</strong></summary>
+
+Write engaging LinkedIn posts from proven formats and templates, matched to your own voice.
+
+- Source: https://github.com/ognjengt/founder-skills/tree/main/skills/linkedin-writer
+- Submitted by: minnxdao
+- Tags: writing, content
+
+<!-- surfmind:community-skill
+url: https://github.com/ognjengt/founder-skills/tree/main/skills/linkedin-writer
+shortDescription: Write engaging LinkedIn posts from proven formats and templates, matched to your own voice.
+submittedBy: "minnxdao"
+tags:
+  - writing
+  - content
+-->
+
+</details>
+
+<details>
+<summary><strong>Marketing Idea Matcher</strong></summary>
+
+Match your business against a database of 170+ proven marketing strategies and get the ideas that fit it best.
+
+- Source: https://github.com/ognjengt/founder-skills/tree/main/skills/marketing-ideas
+- Submitted by: minnxdao
+- Tags: marketing
+
+<!-- surfmind:community-skill
+url: https://github.com/ognjengt/founder-skills/tree/main/skills/marketing-ideas
+shortDescription: Match your business against a database of 170+ proven marketing strategies and get the ideas that fit it best.
+submittedBy: "minnxdao"
+tags:
+  - marketing
+-->
+
+</details>
+
+<details>
+<summary><strong>Outreach Specialist</strong></summary>
+
+Write personalized cold emails, LinkedIn DMs and follow up sequences that get replies and book calls.
+
+- Source: https://github.com/ognjengt/founder-skills/tree/main/skills/outreach-specialist
+- Submitted by: minnxdao
+- Tags: writing, marketing
+
+<!-- surfmind:community-skill
+url: https://github.com/ognjengt/founder-skills/tree/main/skills/outreach-specialist
+shortDescription: Write personalized cold emails, LinkedIn DMs and follow up sequences that get replies and book calls.
+submittedBy: "minnxdao"
+tags:
+  - writing
+  - marketing
+-->
+
+</details>
+
+<details>
+<summary><strong>Product Hunt Launch Plan</strong></summary>
+
+Build a personalized, step by step Product Hunt launch plan and checklist aimed at ranking first on launch day.
+
+- Source: https://github.com/ognjengt/founder-skills/tree/main/skills/product-hunt-launch-plan
+- Submitted by: minnxdao
+- Tags: marketing
+
+<!-- surfmind:community-skill
+url: https://github.com/ognjengt/founder-skills/tree/main/skills/product-hunt-launch-plan
+shortDescription: Build a personalized, step by step Product Hunt launch plan and checklist aimed at ranking first on launch day.
+submittedBy: "minnxdao"
+tags:
+  - marketing
+-->
+
+</details>
+
+<details>
+<summary><strong>SOP Creator</strong></summary>
+
+Turn a repeatable business process into a detailed standard operating procedure with clear steps, roles and checks.
+
+- Source: https://github.com/ognjengt/founder-skills/tree/main/skills/sop-creator
+- Submitted by: minnxdao
+- Tags: productivity
+
+<!-- surfmind:community-skill
+url: https://github.com/ognjengt/founder-skills/tree/main/skills/sop-creator
+shortDescription: Turn a repeatable business process into a detailed standard operating procedure with clear steps, roles and checks.
+submittedBy: "minnxdao"
+tags:
+  - productivity
+-->
+
+</details>
+
+<details>
+<summary><strong>Strategic Planning</strong></summary>
+
+Find the three highest impact next moves for growing your business, after a few questions about bottlenecks and opportunities.
+
+- Source: https://github.com/ognjengt/founder-skills/tree/main/skills/strategic-planning
+- Submitted by: minnxdao
+- Tags: productivity, marketing
+
+<!-- surfmind:community-skill
+url: https://github.com/ognjengt/founder-skills/tree/main/skills/strategic-planning
+shortDescription: Find the three highest impact next moves for growing your business, after a few questions about bottlenecks and opportunities.
+submittedBy: "minnxdao"
+tags:
+  - productivity
+  - marketing
+-->
+
+</details>
+
+<details>
+<summary><strong>Viral Hook Creator</strong></summary>
+
+Write attention grabbing openings for posts, threads and videos from proven psychological patterns and trigger words.
+
+- Source: https://github.com/ognjengt/founder-skills/tree/main/skills/viral-hook-creator
+- Submitted by: minnxdao
+- Tags: writing, content
+
+<!-- surfmind:community-skill
+url: https://github.com/ognjengt/founder-skills/tree/main/skills/viral-hook-creator
+shortDescription: Write attention grabbing openings for posts, threads and videos from proven psychological patterns and trigger words.
+submittedBy: "minnxdao"
+tags:
+  - writing
+  - content
+-->
+
+</details>
+
+<details>
+<summary><strong>X Writer</strong></summary>
+
+Write engaging X posts and threads from proven formats and templates, matched to your own voice.
+
+- Source: https://github.com/ognjengt/founder-skills/tree/main/skills/x-writer
+- Submitted by: minnxdao
+- Tags: writing, content
+
+<!-- surfmind:community-skill
+url: https://github.com/ognjengt/founder-skills/tree/main/skills/x-writer
+shortDescription: Write engaging X posts and threads from proven formats and templates, matched to your own voice.
+submittedBy: "minnxdao"
+tags:
+  - writing
+  - content
+-->
+
+</details>
+
+<details>
+<summary><strong>Blog Intro</strong></summary>
+
+Write short blog post intros that match reader intent, show why the topic matters and tease what the article covers.
+
+- Source: https://github.com/Illyism/seo-skills/tree/main/content/intro
+- Submitted by: minnxdao
+- Tags: writing, content
+
+<!-- surfmind:community-skill
+url: https://github.com/Illyism/seo-skills/tree/main/content/intro
+shortDescription: Write short blog post intros that match reader intent, show why the topic matters and tease what the article covers.
+submittedBy: "minnxdao"
+tags:
+  - writing
+  - content
+-->
+
+</details>
+
+<details>
+<summary><strong>Blitz Copy</strong></summary>
+
+Rewrite flat landing pages, headlines, cold emails and social hooks with the Hook, Spike and Payoff copywriting system.
+
+- Source: https://github.com/Illyism/seo-skills/tree/main/copywriting/blitz-copy
+- Submitted by: minnxdao
+- Tags: writing, marketing
+
+<!-- surfmind:community-skill
+url: https://github.com/Illyism/seo-skills/tree/main/copywriting/blitz-copy
+shortDescription: Rewrite flat landing pages, headlines, cold emails and social hooks with the Hook, Spike and Payoff copywriting system.
+submittedBy: "minnxdao"
+tags:
+  - writing
+  - marketing
+-->
+
+</details>
+
+<details>
+<summary><strong>Customer Journey</strong></summary>
+
+Map how customers discover and choose a product across Google, AI chatbots and social platforms, stage by stage, and what content to create for each.
+
+- Source: https://github.com/Illyism/seo-skills/tree/main/marketing/customer-journey
+- Submitted by: minnxdao
+- Tags: marketing, research
+
+<!-- surfmind:community-skill
+url: https://github.com/Illyism/seo-skills/tree/main/marketing/customer-journey
+shortDescription: Map how customers discover and choose a product across Google, AI chatbots and social platforms, stage by stage, and what content to create for each.
+submittedBy: "minnxdao"
+tags:
+  - marketing
+  - research
+-->
+
+</details>
+
+<details>
+<summary><strong>Blitz SEO</strong></summary>
+
+Plan a 30 day SEO sprint that focuses intent, internal links, proof and backlinks on one money page to push it into the top three.
+
+- Source: https://github.com/Illyism/seo-skills/tree/main/seo/blitz-seo
+- Submitted by: minnxdao
+- Tags: marketing
+
+<!-- surfmind:community-skill
+url: https://github.com/Illyism/seo-skills/tree/main/seo/blitz-seo
+shortDescription: Plan a 30 day SEO sprint that focuses intent, internal links, proof and backlinks on one money page to push it into the top three.
+submittedBy: "minnxdao"
+tags:
+  - marketing
+-->
+
+</details>
+
+<details>
+<summary><strong>Blog Refresher</strong></summary>
+
+Refresh an existing blog post to outrank competitors with a six phase content audit and search results gap analysis.
+
+- Source: https://github.com/Illyism/seo-skills/tree/main/seo/blog-refresher
+- Submitted by: minnxdao
+- Tags: content, marketing
+
+<!-- surfmind:community-skill
+url: https://github.com/Illyism/seo-skills/tree/main/seo/blog-refresher
+shortDescription: Refresh an existing blog post to outrank competitors with a six phase content audit and search results gap analysis.
+submittedBy: "minnxdao"
+tags:
+  - content
+  - marketing
+-->
+
+</details>
+
+<details>
+<summary><strong>SEO Title Optimization</strong></summary>
+
+Audit and rewrite page titles and title tags for higher click through, no truncation and alignment with the H1.
+
+- Source: https://github.com/Illyism/seo-skills/tree/main/seo/seo-title-optimization
+- Submitted by: minnxdao
+- Tags: content, marketing
+
+<!-- surfmind:community-skill
+url: https://github.com/Illyism/seo-skills/tree/main/seo/seo-title-optimization
+shortDescription: Audit and rewrite page titles and title tags for higher click through, no truncation and alignment with the H1.
+submittedBy: "minnxdao"
+tags:
+  - content
+  - marketing
+-->
+
+</details>
+
+<details>
+<summary><strong>Viral Hooks</strong></summary>
+
+Pick the strongest of 100 proven hook frameworks for a topic and platform, fill it in and offer three variations.
+
+- Source: https://github.com/blotato/contentskills/tree/main/skills/viral-hooks
+- Submitted by: minnxdao
+- Tags: writing, content
+
+<!-- surfmind:community-skill
+url: https://github.com/blotato/contentskills/tree/main/skills/viral-hooks
+shortDescription: Pick the strongest of 100 proven hook frameworks for a topic and platform, fill it in and offer three variations.
+submittedBy: "minnxdao"
+tags:
+  - writing
+  - content
+-->
+
+</details>
+
+<details>
+<summary><strong>Post Grader</strong></summary>
+
+Grade a social media post out of 10 on hook strength, curiosity, emotion, shareability and platform fit, with the top three fixes.
+
+- Source: https://github.com/blotato/contentskills/tree/main/skills/post-grader
+- Submitted by: minnxdao
+- Tags: writing, content
+
+<!-- surfmind:community-skill
+url: https://github.com/blotato/contentskills/tree/main/skills/post-grader
+shortDescription: Grade a social media post out of 10 on hook strength, curiosity, emotion, shareability and platform fit, with the top three fixes.
+submittedBy: "minnxdao"
+tags:
+  - writing
+  - content
+-->
+
+</details>
+
+<details>
+<summary><strong>Hook Generator</strong></summary>
+
+Write scroll stopping opening lines for LinkedIn posts, with several options in different hook styles to pick from.
+
+- Source: https://github.com/charlie947/social-media-skills/tree/main/skills/hook-generator
+- Submitted by: minnxdao
+- Tags: writing, content
+
+<!-- surfmind:community-skill
+url: https://github.com/charlie947/social-media-skills/tree/main/skills/hook-generator
+shortDescription: Write scroll stopping opening lines for LinkedIn posts, with several options in different hook styles to pick from.
+submittedBy: "minnxdao"
+tags:
+  - writing
+  - content
+-->
+
+</details>
+
+<details>
+<summary><strong>Post Formatter</strong></summary>
+
+Reformat a draft into a clean, readable LinkedIn layout with short paragraphs, white space and a strong first line.
+
+- Source: https://github.com/charlie947/social-media-skills/tree/main/skills/post-formatter
+- Submitted by: minnxdao
+- Tags: writing, content
+
+<!-- surfmind:community-skill
+url: https://github.com/charlie947/social-media-skills/tree/main/skills/post-formatter
+shortDescription: Reformat a draft into a clean, readable LinkedIn layout with short paragraphs, white space and a strong first line.
+submittedBy: "minnxdao"
+tags:
+  - writing
+  - content
+-->
+
+</details>
+
+<details>
+<summary><strong>Post Scorer</strong></summary>
+
+Score a LinkedIn draft before you publish on hook, structure, voice and likely engagement, with concrete fixes.
+
+- Source: https://github.com/charlie947/social-media-skills/tree/main/skills/post-scorer
+- Submitted by: minnxdao
+- Tags: writing, content
+
+<!-- surfmind:community-skill
+url: https://github.com/charlie947/social-media-skills/tree/main/skills/post-scorer
+shortDescription: Score a LinkedIn draft before you publish on hook, structure, voice and likely engagement, with concrete fixes.
+submittedBy: "minnxdao"
+tags:
+  - writing
+  - content
+-->
+
+</details>
+
+<details>
+<summary><strong>Pinned Comment</strong></summary>
+
+Write a deadpan pinned first comment for a LinkedIn post, plus a matching image prompt to go with it.
+
+- Source: https://github.com/charlie947/social-media-skills/tree/main/skills/pinned-comment
+- Submitted by: minnxdao
+- Tags: writing, content
+
+<!-- surfmind:community-skill
+url: https://github.com/charlie947/social-media-skills/tree/main/skills/pinned-comment
+shortDescription: Write a deadpan pinned first comment for a LinkedIn post, plus a matching image prompt to go with it.
+submittedBy: "minnxdao"
+tags:
+  - writing
+  - content
+-->
+
+</details>
+
+<details>
+<summary><strong>Quote Post</strong></summary>
+
+Turn an idea into shareable quote options and an image prompt for a branded quote card.
+
+- Source: https://github.com/charlie947/social-media-skills/tree/main/skills/quote-post
+- Submitted by: minnxdao
+- Tags: content
+
+<!-- surfmind:community-skill
+url: https://github.com/charlie947/social-media-skills/tree/main/skills/quote-post
+shortDescription: Turn an idea into shareable quote options and an image prompt for a branded quote card.
+submittedBy: "minnxdao"
+tags:
+  - content
+-->
+
+</details>
+
+<details>
+<summary><strong>Gemini Carousel</strong></summary>
+
+Turn source content into a slide by slide LinkedIn carousel brief, then write an image prompt for every slide.
+
+- Source: https://github.com/charlie947/social-media-skills/tree/main/skills/gemini-carousel
+- Submitted by: minnxdao
+- Tags: content, marketing
+
+<!-- surfmind:community-skill
+url: https://github.com/charlie947/social-media-skills/tree/main/skills/gemini-carousel
+shortDescription: Turn source content into a slide by slide LinkedIn carousel brief, then write an image prompt for every slide.
+submittedBy: "minnxdao"
+tags:
+  - content
+  - marketing
+-->
+
+</details>
+
+<details>
+<summary><strong>Gemini Infographic</strong></summary>
+
+Turn a post or idea into an infographic brief and a ready to paste image generation prompt.
+
+- Source: https://github.com/charlie947/social-media-skills/tree/main/skills/gemini-infographic
+- Submitted by: minnxdao
+- Tags: content
+
+<!-- surfmind:community-skill
+url: https://github.com/charlie947/social-media-skills/tree/main/skills/gemini-infographic
+shortDescription: Turn a post or idea into an infographic brief and a ready to paste image generation prompt.
+submittedBy: "minnxdao"
+tags:
+  - content
+-->
+
+</details>
+
+<details>
+<summary><strong>YouTube Thumbnail</strong></summary>
+
+Develop YouTube thumbnail concepts from a video title and write image prompts for the strongest ones.
+
+- Source: https://github.com/charlie947/social-media-skills/tree/main/skills/youtube-thumbnail
+- Submitted by: minnxdao
+- Tags: content, marketing
+
+<!-- surfmind:community-skill
+url: https://github.com/charlie947/social-media-skills/tree/main/skills/youtube-thumbnail
+shortDescription: Develop YouTube thumbnail concepts from a video title and write image prompts for the strongest ones.
+submittedBy: "minnxdao"
+tags:
+  - content
+  - marketing
+-->
+
+</details>
+
+<details>
+<summary><strong>Niche Research</strong></summary>
+
+Find the past week's news and stories in your niche and turn them into post angles worth writing about.
+
+- Source: https://github.com/charlie947/social-media-skills/tree/main/skills/niche-research
+- Submitted by: minnxdao
+- Tags: research, content
+
+<!-- surfmind:community-skill
+url: https://github.com/charlie947/social-media-skills/tree/main/skills/niche-research
+shortDescription: Find the past week's news and stories in your niche and turn them into post angles worth writing about.
+submittedBy: "minnxdao"
+tags:
+  - research
+  - content
+-->
+
+</details>
+
+<details>
+<summary><strong>Content Matrix</strong></summary>
+
+Build a content plan that crosses your topic pillars with post formats, giving a grid of ready post ideas.
+
+- Source: https://github.com/charlie947/social-media-skills/tree/main/skills/content-matrix
+- Submitted by: minnxdao
+- Tags: content, marketing
+
+<!-- surfmind:community-skill
+url: https://github.com/charlie947/social-media-skills/tree/main/skills/content-matrix
+shortDescription: Build a content plan that crosses your topic pillars with post formats, giving a grid of ready post ideas.
+submittedBy: "minnxdao"
+tags:
+  - content
+  - marketing
+-->
+
+</details>
+
+<details>
+<summary><strong>Profile Optimizer</strong></summary>
+
+Rewrite your LinkedIn headline, about section and featured items around your audience and point of view.
+
+- Source: https://github.com/charlie947/social-media-skills/tree/main/skills/profile-optimizer
+- Submitted by: minnxdao
+- Tags: writing, career
+
+<!-- surfmind:community-skill
+url: https://github.com/charlie947/social-media-skills/tree/main/skills/profile-optimizer
+shortDescription: Rewrite your LinkedIn headline, about section and featured items around your audience and point of view.
+submittedBy: "minnxdao"
+tags:
+  - writing
+  - career
 -->
 
 </details>
