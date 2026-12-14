@@ -1,8 +1,8 @@
 ---
 name: flashcard-maker
 description: Turns the current page, selected tabs, attached files, or selected text into study flashcards with one fact per card, ready to review or import into Anki or Quizlet. Use when the user says "make flashcards", "create flashcards", "turn this into flashcards", "Anki cards", "Quizlet set", "study cards", or "help me memorize this".
+author: surfmind
 metadata:
-  author: surfmind
   icon: BookMarked
   tags:
     - learning

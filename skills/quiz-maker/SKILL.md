@@ -1,8 +1,8 @@
 ---
 name: quiz-maker
 description: Creates quizzes and practice questions from the current page, selected tabs, attached files, or selected text, with multiple choice, true or false, and short answer questions plus an answer key that explains each answer. Use when the user says "make a quiz", "quiz me", "test my understanding", "practice questions", "exam questions", "comprehension questions", or "create a test from this".
+author: surfmind
 metadata:
-  author: surfmind
   icon: MessageCircleQuestion
   tags:
     - learning
