@@ -28,6 +28,29 @@
       "answer": "The storming of the Bastille",
       "keyPoints": ["Storming of the Bastille", "14 July 1789"],
       "explanation": "The article describes the storming of the Bastille on 14 July 1789 as the revolution's starting point."
+    },
+    {
+      "type": "fill",
+      "prompt": "The period of mass executions from 1793 to 1794 is known as the _____.",
+      "answer": "Reign of Terror",
+      "alternatives": ["the Reign of Terror"],
+      "explanation": "The article calls the period of mass executions in 1793 and 1794 the Reign of Terror."
+    },
+    {
+      "type": "match",
+      "prompt": "Match each group to its role in the French Revolution.",
+      "pairs": [
+        { "left": "Jacobins", "right": "Radical political club" },
+        { "left": "Third Estate", "right": "Represented commoners" },
+        { "left": "National Guard", "right": "Citizens' militia" }
+      ],
+      "explanation": "The groups played distinct roles in politics, representation, and public order."
+    },
+    {
+      "type": "order",
+      "prompt": "Put these events in order from earliest to latest.",
+      "items": ["Abolition of feudal privileges", "Adoption of the Constitution of 1791", "Abolition of the monarchy"],
+      "explanation": "The Assembly abolished feudal privileges in 1789, adopted a constitution in 1791, and the Convention abolished the monarchy in 1792."
     }
   ]
 }
@@ -35,13 +58,15 @@
 <style>
   :root {
     --bg: #f6f5f2; --surface: #ffffff; --text: #1d1d1f; --muted: #6b6b70; --line: #e3e1dc;
-    --accent: #2f5bd3; --accent-soft: #e8eefc; --good: #1f7a4d; --good-soft: #e4f4ea; --bad: #b42318; --bad-soft: #fdeceb;
+    --accent: #2f5bd3; --accent-soft: #e8eefc; --good: #1f7a4d; --good-soft: #e4f4ea; --bad: #b42318; --bad-soft: #fdeceb; --on-accent: #fff;
     --radius: 14px; --shadow: 0 1px 2px rgba(0,0,0,.06), 0 8px 24px rgba(0,0,0,.06);
   }
   @media (prefers-color-scheme: dark) {
     :root {
+      color-scheme: dark;
       --bg: #141416; --surface: #1e1e22; --text: #ececef; --muted: #9a9aa2; --line: #303036;
       --accent: #7c9cff; --accent-soft: #232b45; --good: #5fd39a; --good-soft: #17301f; --bad: #ff8a80; --bad-soft: #3a1d1b;
+      --on-accent: #141416;
       --shadow: 0 1px 2px rgba(0,0,0,.4), 0 8px 24px rgba(0,0,0,.3);
     }
   }
@@ -53,8 +78,8 @@
   .meta { color: var(--muted); font-size: .9rem; margin: 0; }
   button { font: inherit; color: inherit; cursor: pointer; border-radius: 10px; border: 1px solid var(--line); background: var(--surface); padding: 8px 14px; }
   button:hover:not(:disabled) { border-color: var(--muted); }
-  button:focus-visible, textarea:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
-  button.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+  :is(button, textarea, input, select):focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  button.primary { background: var(--accent); border-color: var(--accent); color: var(--on-accent); }
   button[aria-pressed="true"] { background: var(--accent-soft); border-color: var(--accent); color: var(--accent); }
   button:disabled { cursor: default; }
   .tabs { display: flex; gap: 6px; }
@@ -70,12 +95,25 @@
   .option .letter { flex: none; width: 1.75rem; height: 1.75rem; border-radius: 8px; display: grid; place-items: center; font-size: .85rem; font-weight: 600; background: var(--bg); border: 1px solid var(--line); }
   .option .text { padding-top: 2px; overflow-wrap: anywhere; }
   .option.correct { border-color: var(--good); background: var(--good-soft); }
-  .option.correct .letter { background: var(--good); border-color: var(--good); color: #fff; }
+  .option.correct .letter { background: var(--good); border-color: var(--good); color: var(--on-accent); }
   .option.wrong { border-color: var(--bad); background: var(--bad-soft); }
-  .option.wrong .letter { background: var(--bad); border-color: var(--bad); color: #fff; }
+  .option.wrong .letter { background: var(--bad); border-color: var(--bad); color: var(--on-accent); }
   .option:disabled:not(.correct):not(.wrong) { opacity: .55; }
   .tf { grid-template-columns: 1fr 1fr; }
-  textarea { width: 100%; min-height: 96px; font: inherit; color: var(--text); background: var(--bg); border: 1px solid var(--line); border-radius: 10px; padding: 10px 12px; resize: vertical; }
+  textarea, input, select { width: 100%; font: inherit; color: var(--text); background: var(--bg); border: 1px solid var(--line); border-radius: 10px; padding: 10px 12px; }
+  textarea { min-height: 96px; resize: vertical; }
+  fieldset { min-inline-size: 0; border: 0; margin: 0; padding: 0; }
+  .match-row { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); align-items: center; gap: 8px; overflow-wrap: anywhere; }
+  .match-row select { text-overflow: ellipsis; }
+  .sequence { margin: 0; padding-inline-start: 1.5rem; }
+  .sequence li { border: 1px solid var(--line); border-radius: 10px; padding: 6px 8px; }
+  .sequence .row { flex-wrap: nowrap; }
+  .sequence .item { min-inline-size: 0; overflow-wrap: anywhere; }
+  .move-buttons { display: flex; flex: none; gap: 6px; }
+  .move-buttons button { min-width: 44px; min-height: 44px; padding: 6px; }
+  .move-buttons button:disabled { opacity: .4; }
+  .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+  .answer-text { white-space: pre-line; overflow-wrap: anywhere; }
   .feedback { margin-top: 16px; border-radius: 12px; padding: 14px 16px; }
   .feedback.good { background: var(--good-soft); }
   .feedback.bad { background: var(--bad-soft); }
@@ -105,7 +143,12 @@
   .key .ans b { color: var(--good); }
   .key .why { color: var(--muted); font-size: .95rem; }
   [hidden] { display: none !important; }
-  @media (max-width: 520px) { .panel { padding: 18px; } .prompt { font-size: 1.1rem; } }
+  @media (max-width: 520px) {
+    .panel { padding: 18px; }
+    .prompt { font-size: 1.1rem; }
+    .match-row { grid-template-columns: minmax(0, 1fr); gap: 4px; }
+    .match-row + .match-row { margin-top: 4px; }
+  }
   @media (hover: none) { .keys { display: none; } }
   @media (prefers-reduced-motion: reduce) { .progress > div { transition: none; } }
   @media print {
@@ -113,6 +156,7 @@
     header .tabs, #quiz-view, .actions.print-hide { display: none !important; }
     #key-view { display: block !important; }
     .panel { box-shadow: none; border: 0; padding: 0; }
+    .meta, .key .opts, .key .ans b, .key .why { color: #000; }
   }
 </style>
 </head>
@@ -172,7 +216,7 @@
   const $ = (id) => document.getElementById(id);
   const el = (tag, props = {}, ...kids) => { const n = Object.assign(document.createElement(tag), props); n.append(...kids.filter((k) => k != null)); return n; };
   const LETTERS = "ABCDEFGH";
-  const KIND = { mc: "Multiple choice", tf: "True or false", short: "Short answer" };
+  const KIND = { mc: "Multiple choice", tf: "True or false", short: "Short answer", fill: "Fill in the blank", match: "Matching", order: "Sequencing" };
   const results = new Map();
   let order = questions.map((q) => q.id);
   let pos = 0;
@@ -182,15 +226,37 @@
   $("title").textContent = quiz.title || "Quiz";
   $("meta").textContent = [quiz.source, `${questions.length} question${questions.length === 1 ? "" : "s"}`].filter(Boolean).join(" · ");
 
-  const correctText = (q) => q.type === "mc" ? `${LETTERS[q.answer]}. ${q.options[q.answer]}` : q.type === "tf" ? (q.answer ? "True" : "False") : q.answer;
-  const yourText = (q, given) => given == null ? "" : q.type === "mc" ? `${LETTERS[given]}. ${q.options[given]}` : q.type === "tf" ? (given ? "True" : "False") : given;
+  function answerText(q, given = q.answer) {
+    switch (q.type) {
+      case "mc": return `${LETTERS[given]}. ${q.options[given]}`;
+      case "tf": return given ? "True" : "False";
+      case "match": return q.pairs.map(({ left }, i) => `${left} → ${q.pairs[given?.[i] ?? i].right}`).join("\n");
+      case "order": {
+        const items = given ? given.map((index) => q.items[index]) : q.items;
+        return items.map((item, i) => `${i + 1}. ${item}`).join("\n");
+      }
+      default: return given;
+    }
+  }
 
-  function feedback(q, ok, given) {
+  function shuffledIndexes(items) {
+    const indexes = items.map((_, i) => i);
+    for (let i = indexes.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [indexes[i], indexes[j]] = [indexes[j], indexes[i]];
+    }
+    if (indexes.length > 1 && indexes.every((index, i) => index === i)) {
+      indexes.push(indexes.shift());
+    }
+    return indexes;
+  }
+
+  function feedback(q, ok) {
     const box = $("feedback");
     box.className = `feedback ${ok === null ? "neutral" : ok ? "good" : "bad"}`;
-    const head = ok === null ? "Model answer" : ok ? "Correct" : `Not quite. The answer is ${correctText(q)}`;
+    const head = ok === null ? "Model answer" : ok ? "Correct" : "Not quite";
     const kids = [el("strong", { textContent: head })];
-    if (q.type === "short") kids.push(el("p", { textContent: q.answer }));
+    if (!ok) kids.push(el("p", { className: "answer-text", textContent: answerText(q) }));
     if (q.type === "short" && q.keyPoints?.length) kids.push(el("ul", {}, ...q.keyPoints.map((k) => el("li", { textContent: k }))));
     if (q.explanation) kids.push(el("p", { textContent: q.explanation }));
     box.replaceChildren(...kids);
@@ -200,7 +266,7 @@
   function record(q, ok, given) {
     results.set(q.id, { ok, given });
     answered = true;
-    $("running").textContent = `${[...results.values()].filter((r) => r.ok).length} correct so far`;
+    $("running").textContent = `${order.filter((id) => results.get(id)?.ok).length} correct so far`;
   }
 
   function nextButton() {
@@ -221,8 +287,105 @@
       else if (value === given) b.classList.add("wrong");
     });
     record(q, ok, given);
-    feedback(q, ok, given);
+    feedback(q, ok);
     nextButton();
+  }
+
+  function matchingFields(q, fields) {
+    const indexes = shuffledIndexes(q.pairs);
+    const selects = q.pairs.map(({ left }) => {
+      const select = el("select", { required: true },
+        el("option", { value: "", textContent: "Choose a match" }),
+        ...indexes.map((index) => el("option", { value: String(index), textContent: q.pairs[index].right })));
+      fields.append(el("label", { className: "match-row" }, el("span", { textContent: left }), select));
+      return select;
+    });
+    fields.addEventListener("change", () => {
+      selects.forEach((select) => {
+        const used = new Set(selects.filter((other) => other !== select).map((other) => other.value));
+        for (const option of select.options) {
+          option.disabled = option.value !== "" && used.has(option.value);
+        }
+      });
+    });
+    return () => selects.map((select) => Number(select.value));
+  }
+
+  function sequencingFields(q, fields) {
+    const list = el("ol", { className: "options sequence" });
+    const status = el("div", { className: "sr-only" });
+    status.setAttribute("role", "status");
+    const indexes = shuffledIndexes(q.items);
+    const rows = q.items.map((item, index) => {
+      const up = el("button", { type: "button", textContent: "↑", ariaLabel: `Move ${item} up` });
+      const down = el("button", { type: "button", textContent: "↓", ariaLabel: `Move ${item} down` });
+      const row = el("li", {}, el("div", { className: "row" },
+        el("span", { className: "item", textContent: item }),
+        el("div", { className: "move-buttons" }, up, down)));
+      up.addEventListener("click", () => move(index, -1, up, down));
+      down.addEventListener("click", () => move(index, 1, down, up));
+      return { row, up, down };
+    });
+
+    function render() {
+      list.replaceChildren(...indexes.map((index, pos) => {
+        const { row, up, down } = rows[index];
+        up.disabled = pos === 0;
+        down.disabled = pos === indexes.length - 1;
+        return row;
+      }));
+    }
+
+    function move(index, direction, button, otherButton) {
+      const from = indexes.indexOf(index);
+      const to = from + direction;
+      [indexes[from], indexes[to]] = [indexes[to], indexes[from]];
+      render();
+      (button.disabled ? otherButton : button).focus();
+      status.textContent = `${q.items[index]} moved to position ${to + 1} of ${indexes.length}.`;
+    }
+
+    render();
+    fields.append(list, status);
+    return () => [...indexes];
+  }
+
+  function renderCheckedAnswer(q, area) {
+    const fields = el("fieldset", { className: "options" });
+    fields.setAttribute("aria-labelledby", "prompt");
+    const form = el("form", { id: "checked-answer" }, fields);
+    const check = el("button", { type: "submit", className: "primary", textContent: "Check answer" });
+    check.setAttribute("form", form.id);
+    let readAnswer;
+
+    if (q.type === "fill") {
+      const input = el("input", { type: "text", required: true, autocomplete: "off", spellcheck: false, ariaLabel: "Missing text", placeholder: "Enter the missing text" });
+      input.addEventListener("input", () => input.setCustomValidity(input.value.trim() ? "" : "Enter an answer."));
+      fields.append(input);
+      readAnswer = () => input.value.trim();
+    } else if (q.type === "match") {
+      readAnswer = matchingFields(q, fields);
+    } else {
+      readAnswer = sequencingFields(q, fields);
+    }
+
+    form.addEventListener("submit", (event) => {
+      event.preventDefault();
+      if (answered) return;
+      const given = readAnswer();
+      const normalize = (text) => text.normalize().trim().replace(/\s+/g, " ").toLowerCase();
+      const ok = q.type === "fill"
+        ? [q.answer, ...(q.alternatives || [])].some((answer) => normalize(answer) === normalize(given))
+        : given.every((index, i) => index === i);
+      fields.disabled = true;
+      record(q, ok, given);
+      feedback(q, ok);
+      nextButton();
+    });
+
+    area.replaceChildren(form);
+    $("actions").replaceChildren(check);
+    fields.querySelector("input, select, button:enabled")?.focus();
   }
 
   function renderQuestion() {
@@ -235,7 +398,9 @@
     $("prompt").textContent = q.type === "tf" ? `True or false: ${q.prompt}` : q.prompt;
     $("feedback").hidden = true;
     $("actions").replaceChildren();
+    $("keys").replaceChildren();
     const area = $("answer-area");
+    area._choose = null;
 
     if (q.type === "mc" || q.type === "tf") {
       const labels = q.type === "mc" ? q.options : ["True", "False"];
@@ -248,7 +413,7 @@
       $("keys").replaceChildren(...(q.type === "mc"
         ? [el("kbd", { textContent: "A" }), "–", el("kbd", { textContent: "D" }), " or ", el("kbd", { textContent: "1" }), "–", el("kbd", { textContent: String(labels.length) }), " to answer · ", el("kbd", { textContent: "Enter" }), " next"]
         : [el("kbd", { textContent: "T" }), " or ", el("kbd", { textContent: "F" }), " to answer · ", el("kbd", { textContent: "Enter" }), " next"]));
-    } else {
+    } else if (q.type === "short") {
       const input = el("textarea", { placeholder: "Write your answer, then check it against the model answer.", ariaLabel: "Your answer" });
       const reveal = el("button", { className: "primary", textContent: "Show answer" });
       reveal.addEventListener("click", () => {
@@ -263,10 +428,11 @@
         got.focus();
       });
       area.replaceChildren(input);
-      area._choose = null;
       $("actions").replaceChildren(reveal);
       $("keys").replaceChildren("Compare your answer with the key points, then mark it yourself.");
       input.focus();
+    } else {
+      renderCheckedAnswer(q, area);
     }
   }
 
@@ -281,13 +447,13 @@
     $("retry-missed").hidden = !missed.length;
     $("review").replaceChildren(...round.map((q, i) => {
       const r = results.get(q.id) || {};
-      const detail = r.ok ? correctText(q) : `You: ${yourText(q, r.given) || "(skipped)"} · Answer: ${correctText(q)}`;
+      const detail = r.ok ? answerText(q) : `You: ${r.given == null ? "(skipped)" : answerText(q, r.given)}\nAnswer: ${answerText(q)}`;
       return el("li", {},
         el("div", { className: "head" }, el("span", { textContent: `${i + 1}. ${q.prompt}` }), el("span", { className: `pill ${r.ok ? "good" : "bad"}`, textContent: r.ok ? "Correct" : "Missed" })),
-        el("div", { className: "detail", textContent: detail }),
+        el("div", { className: "detail answer-text", textContent: detail }),
         q.explanation ? el("div", { className: "detail", textContent: q.explanation }) : null);
     }));
-    $("retry-missed").focus();
+    $(missed.length ? "retry-missed" : "restart").focus();
   }
 
   function next() { pos += 1; if (pos >= order.length) renderResult(); else renderQuestion(); }
@@ -303,7 +469,8 @@
     $("key-list").replaceChildren(...questions.map((q) => el("li", {},
       el("div", { className: "q", textContent: q.type === "tf" ? `True or false: ${q.prompt}` : q.prompt }),
       q.type === "mc" ? el("ul", { className: "opts" }, ...q.options.map((o, i) => el("li", { textContent: `${LETTERS[i]}. ${o}` }))) : null,
-      el("div", { className: "ans" }, el("b", { textContent: correctText(q) })),
+      el("div", { className: "ans answer-text" }, el("b", { textContent: answerText(q) })),
+      q.alternatives?.length ? el("div", { className: "why", textContent: `Also accepted: ${q.alternatives.join(", ")}` }) : null,
       q.keyPoints?.length ? el("div", { className: "why", textContent: `Key points: ${q.keyPoints.join("; ")}` }) : null,
       q.explanation ? el("div", { className: "why", textContent: q.explanation }) : null)));
   }
@@ -313,7 +480,6 @@
     $("quiz-view").hidden = !isQuiz; $("key-view").hidden = isQuiz;
     $("tab-quiz").setAttribute("aria-pressed", String(isQuiz));
     $("tab-key").setAttribute("aria-pressed", String(!isQuiz));
-    if (!isQuiz) renderKey();
   }
 
   $("tab-quiz").addEventListener("click", () => show("quiz"));
@@ -323,7 +489,7 @@
   $("retry-missed").addEventListener("click", () => start(order.filter((id) => !results.get(id)?.ok)));
 
   document.addEventListener("keydown", (e) => {
-    if ($("quiz-view").hidden || $("asking").hidden || e.metaKey || e.ctrlKey || e.altKey || e.target.tagName === "TEXTAREA") return;
+    if ($("quiz-view").hidden || $("asking").hidden || e.metaKey || e.ctrlKey || e.altKey) return;
     const area = $("answer-area");
     const k = e.key.toLowerCase();
     if (!answered && area._choose) {
@@ -335,6 +501,7 @@
     }
   });
 
+  renderKey();
   start(order);
 })();
 </script>
