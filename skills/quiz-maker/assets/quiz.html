@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quiz</title>
+<script id="quiz" type="application/json">
+{
+  "title": "The French Revolution",
+  "source": "Current page",
+  "questions": [
+    {
+      "type": "mc",
+      "prompt": "Why did Louis XVI call the Estates-General in 1789?",
+      "options": ["To declare war on Austria", "To approve a new constitution", "To address the crown's financial crisis", "To abolish the monarchy"],
+      "answer": 2,
+      "explanation": "The article says the king summoned the Estates-General to raise money for a nearly bankrupt state."
+    },
+    {
+      "type": "tf",
+      "prompt": "The Declaration of the Rights of Man and of the Citizen was adopted in 1795.",
+      "answer": false,
+      "explanation": "The article dates the Declaration to August 1789."
+    },
+    {
+      "type": "short",
+      "prompt": "What event in July 1789 does the article treat as the start of the revolution?",
+      "answer": "The storming of the Bastille",
+      "keyPoints": ["Storming of the Bastille", "14 July 1789"],
+      "explanation": "The article describes the storming of the Bastille on 14 July 1789 as the revolution's starting point."
+    }
+  ]
+}
+</script>
+<style>
+  :root {
+    --bg: #f6f5f2; --surface: #ffffff; --text: #1d1d1f; --muted: #6b6b70; --line: #e3e1dc;
+    --accent: #2f5bd3; --accent-soft: #e8eefc; --good: #1f7a4d; --good-soft: #e4f4ea; --bad: #b42318; --bad-soft: #fdeceb;
+    --radius: 14px; --shadow: 0 1px 2px rgba(0,0,0,.06), 0 8px 24px rgba(0,0,0,.06);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #141416; --surface: #1e1e22; --text: #ececef; --muted: #9a9aa2; --line: #303036;
+      --accent: #7c9cff; --accent-soft: #232b45; --good: #5fd39a; --good-soft: #17301f; --bad: #ff8a80; --bad-soft: #3a1d1b;
+      --shadow: 0 1px 2px rgba(0,0,0,.4), 0 8px 24px rgba(0,0,0,.3);
+    }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 720px; margin: 0 auto; padding: 24px 16px 48px; }
+  header { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 12px; margin-bottom: 20px; }
+  h1 { font-size: 1.5rem; line-height: 1.2; margin: 0 0 4px; }
+  .meta { color: var(--muted); font-size: .9rem; margin: 0; }
+  button { font: inherit; color: inherit; cursor: pointer; border-radius: 10px; border: 1px solid var(--line); background: var(--surface); padding: 8px 14px; }
+  button:hover:not(:disabled) { border-color: var(--muted); }
+  button:focus-visible, textarea:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  button.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+  button[aria-pressed="true"] { background: var(--accent-soft); border-color: var(--accent); color: var(--accent); }
+  button:disabled { cursor: default; }
+  .tabs { display: flex; gap: 6px; }
+  .row { display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap; }
+  .counts { color: var(--muted); font-size: .9rem; }
+  .progress { height: 6px; background: var(--line); border-radius: 99px; overflow: hidden; margin: 8px 0 16px; }
+  .progress > div { height: 100%; width: 0; background: var(--accent); transition: width .25s ease; }
+  .panel { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow); padding: 24px; }
+  .kind { font-size: .75rem; font-weight: 600; color: var(--muted); letter-spacing: .02em; margin-bottom: 6px; display: flex; justify-content: space-between; gap: 8px; }
+  .prompt { font-size: 1.2rem; line-height: 1.45; margin: 0 0 18px; overflow-wrap: anywhere; }
+  .options { display: grid; gap: 8px; }
+  .option { display: flex; gap: 12px; align-items: flex-start; text-align: left; padding: 12px 14px; width: 100%; }
+  .option .letter { flex: none; width: 1.75rem; height: 1.75rem; border-radius: 8px; display: grid; place-items: center; font-size: .85rem; font-weight: 600; background: var(--bg); border: 1px solid var(--line); }
+  .option .text { padding-top: 2px; overflow-wrap: anywhere; }
+  .option.correct { border-color: var(--good); background: var(--good-soft); }
+  .option.correct .letter { background: var(--good); border-color: var(--good); color: #fff; }
+  .option.wrong { border-color: var(--bad); background: var(--bad-soft); }
+  .option.wrong .letter { background: var(--bad); border-color: var(--bad); color: #fff; }
+  .option:disabled:not(.correct):not(.wrong) { opacity: .55; }
+  .tf { grid-template-columns: 1fr 1fr; }
+  textarea { width: 100%; min-height: 96px; font: inherit; color: var(--text); background: var(--bg); border: 1px solid var(--line); border-radius: 10px; padding: 10px 12px; resize: vertical; }
+  .feedback { margin-top: 16px; border-radius: 12px; padding: 14px 16px; }
+  .feedback.good { background: var(--good-soft); }
+  .feedback.bad { background: var(--bad-soft); }
+  .feedback.neutral { background: var(--accent-soft); }
+  .feedback strong { display: block; margin-bottom: 4px; }
+  .feedback.good strong { color: var(--good); }
+  .feedback.bad strong { color: var(--bad); }
+  .feedback ul { margin: 6px 0 0; padding-left: 20px; }
+  .feedback p { margin: 4px 0 0; }
+  .actions { display: flex; gap: 8px; justify-content: flex-end; flex-wrap: wrap; margin-top: 16px; }
+  .keys { color: var(--muted); font-size: .8rem; text-align: center; margin-top: 14px; }
+  kbd { font: inherit; font-size: .75rem; border: 1px solid var(--line); border-bottom-width: 2px; border-radius: 5px; padding: 0 5px; }
+  .score { text-align: center; padding: 8px 0 4px; }
+  .score .big { font-size: 2.6rem; font-weight: 700; line-height: 1.1; }
+  .score p { color: var(--muted); margin: 6px 0 0; }
+  .review { list-style: none; margin: 20px 0 0; padding: 0; display: grid; gap: 10px; }
+  .review li { border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px; }
+  .review .head { display: flex; justify-content: space-between; gap: 8px; font-weight: 600; }
+  .review .detail { color: var(--muted); font-size: .9rem; margin-top: 4px; }
+  .pill { font-size: .75rem; padding: 2px 8px; border-radius: 99px; white-space: nowrap; font-weight: 600; height: fit-content; }
+  .pill.good { background: var(--good-soft); color: var(--good); }
+  .pill.bad { background: var(--bad-soft); color: var(--bad); }
+  .key ol { margin: 0; padding-left: 22px; display: grid; gap: 18px; }
+  .key .q { font-weight: 600; }
+  .key .opts { margin: 4px 0 0; padding-left: 0; list-style: none; color: var(--muted); }
+  .key .ans { margin-top: 6px; }
+  .key .ans b { color: var(--good); }
+  .key .why { color: var(--muted); font-size: .95rem; }
+  [hidden] { display: none !important; }
+  @media (max-width: 520px) { .panel { padding: 18px; } .prompt { font-size: 1.1rem; } }
+  @media (hover: none) { .keys { display: none; } }
+  @media (prefers-reduced-motion: reduce) { .progress > div { transition: none; } }
+  @media print {
+    body { background: #fff; color: #000; }
+    header .tabs, #quiz-view, .actions.print-hide { display: none !important; }
+    #key-view { display: block !important; }
+    .panel { box-shadow: none; border: 0; padding: 0; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <div>
+      <h1 id="title"></h1>
+      <p class="meta" id="meta"></p>
+    </div>
+    <div class="tabs" role="group" aria-label="View">
+      <button id="tab-quiz" aria-pressed="true">Quiz</button>
+      <button id="tab-key" aria-pressed="false">Answer key</button>
+    </div>
+  </header>
+
+  <section id="quiz-view">
+    <div id="asking">
+      <div class="row">
+        <span id="position" class="counts"></span>
+        <span id="running" class="counts"></span>
+      </div>
+      <div class="progress" aria-hidden="true"><div id="bar"></div></div>
+      <div class="panel">
+        <div class="kind"><span id="kind"></span><span id="qsource"></span></div>
+        <p class="prompt" id="prompt"></p>
+        <div id="answer-area"></div>
+        <div id="feedback" class="feedback" role="status" aria-live="polite" hidden></div>
+        <div class="actions" id="actions"></div>
+      </div>
+      <p class="keys" id="keys"></p>
+    </div>
+
+    <div id="result" class="panel" hidden>
+      <div class="score">
+        <div class="big" id="score"></div>
+        <p id="score-text"></p>
+      </div>
+      <div class="actions" style="justify-content:center">
+        <button class="primary" id="retry-missed">Retry the ones I missed</button>
+        <button id="restart">Start over</button>
+      </div>
+      <ul class="review" id="review"></ul>
+    </div>
+  </section>
+
+  <section id="key-view" class="panel key" hidden>
+    <div class="actions print-hide" style="margin-top:0;margin-bottom:12px"><button id="print">Print</button></div>
+    <ol id="key-list"></ol>
+  </section>
+</main>
+
+<script>
+(() => {
+  const quiz = JSON.parse(document.getElementById("quiz").textContent);
+  const questions = (quiz.questions || []).map((q, i) => ({ ...q, id: i }));
+  const $ = (id) => document.getElementById(id);
+  const el = (tag, props = {}, ...kids) => { const n = Object.assign(document.createElement(tag), props); n.append(...kids.filter((k) => k != null)); return n; };
+  const LETTERS = "ABCDEFGH";
+  const KIND = { mc: "Multiple choice", tf: "True or false", short: "Short answer" };
+  const results = new Map();
+  let order = questions.map((q) => q.id);
+  let pos = 0;
+  let answered = false;
+
+  document.title = quiz.title || "Quiz";
+  $("title").textContent = quiz.title || "Quiz";
+  $("meta").textContent = [quiz.source, `${questions.length} question${questions.length === 1 ? "" : "s"}`].filter(Boolean).join(" · ");
+
+  const correctText = (q) => q.type === "mc" ? `${LETTERS[q.answer]}. ${q.options[q.answer]}` : q.type === "tf" ? (q.answer ? "True" : "False") : q.answer;
+  const yourText = (q, given) => given == null ? "" : q.type === "mc" ? `${LETTERS[given]}. ${q.options[given]}` : q.type === "tf" ? (given ? "True" : "False") : given;
+
+  function feedback(q, ok, given) {
+    const box = $("feedback");
+    box.className = `feedback ${ok === null ? "neutral" : ok ? "good" : "bad"}`;
+    const head = ok === null ? "Model answer" : ok ? "Correct" : `Not quite. The answer is ${correctText(q)}`;
+    const kids = [el("strong", { textContent: head })];
+    if (q.type === "short") kids.push(el("p", { textContent: q.answer }));
+    if (q.type === "short" && q.keyPoints?.length) kids.push(el("ul", {}, ...q.keyPoints.map((k) => el("li", { textContent: k }))));
+    if (q.explanation) kids.push(el("p", { textContent: q.explanation }));
+    box.replaceChildren(...kids);
+    box.hidden = false;
+  }
+
+  function record(q, ok, given) {
+    results.set(q.id, { ok, given });
+    answered = true;
+    $("running").textContent = `${[...results.values()].filter((r) => r.ok).length} correct so far`;
+  }
+
+  function nextButton() {
+    const last = pos === order.length - 1;
+    const b = el("button", { className: "primary", textContent: last ? "See results" : "Next question" });
+    b.addEventListener("click", next);
+    $("actions").replaceChildren(b);
+    b.focus();
+  }
+
+  function choose(q, given, buttons) {
+    if (answered) return;
+    const ok = given === q.answer;
+    buttons.forEach((b, i) => {
+      b.disabled = true;
+      const value = q.type === "mc" ? i : i === 0;
+      if (value === q.answer) b.classList.add("correct");
+      else if (value === given) b.classList.add("wrong");
+    });
+    record(q, ok, given);
+    feedback(q, ok, given);
+    nextButton();
+  }
+
+  function renderQuestion() {
+    const q = questions[order[pos]];
+    answered = false;
+    $("position").textContent = `Question ${pos + 1} of ${order.length}`;
+    $("bar").style.width = `${(pos / order.length) * 100}%`;
+    $("kind").textContent = KIND[q.type] || "";
+    $("qsource").textContent = q.source || "";
+    $("prompt").textContent = q.type === "tf" ? `True or false: ${q.prompt}` : q.prompt;
+    $("feedback").hidden = true;
+    $("actions").replaceChildren();
+    const area = $("answer-area");
+
+    if (q.type === "mc" || q.type === "tf") {
+      const labels = q.type === "mc" ? q.options : ["True", "False"];
+      const buttons = labels.map((text, i) => el("button", { className: "option" },
+        el("span", { className: "letter", textContent: q.type === "mc" ? LETTERS[i] : text[0] }),
+        el("span", { className: "text", textContent: text })));
+      buttons.forEach((b, i) => b.addEventListener("click", () => choose(q, q.type === "mc" ? i : i === 0, buttons)));
+      area.replaceChildren(el("div", { className: `options${q.type === "tf" ? " tf" : ""}` }, ...buttons));
+      area._choose = (i) => i < buttons.length && buttons[i].click();
+      $("keys").replaceChildren(...(q.type === "mc"
+        ? [el("kbd", { textContent: "A" }), "–", el("kbd", { textContent: "D" }), " or ", el("kbd", { textContent: "1" }), "–", el("kbd", { textContent: String(labels.length) }), " to answer · ", el("kbd", { textContent: "Enter" }), " next"]
+        : [el("kbd", { textContent: "T" }), " or ", el("kbd", { textContent: "F" }), " to answer · ", el("kbd", { textContent: "Enter" }), " next"]));
+    } else {
+      const input = el("textarea", { placeholder: "Write your answer, then check it against the model answer.", ariaLabel: "Your answer" });
+      const reveal = el("button", { className: "primary", textContent: "Show answer" });
+      reveal.addEventListener("click", () => {
+        input.readOnly = true;
+        feedback(q, null);
+        const got = el("button", { textContent: "I got it" });
+        const missed = el("button", { textContent: "I missed it" });
+        const grade = (ok) => { record(q, ok, input.value.trim() || "(no answer)"); nextButton(); };
+        got.addEventListener("click", () => grade(true));
+        missed.addEventListener("click", () => grade(false));
+        $("actions").replaceChildren(missed, got);
+        got.focus();
+      });
+      area.replaceChildren(input);
+      area._choose = null;
+      $("actions").replaceChildren(reveal);
+      $("keys").replaceChildren("Compare your answer with the key points, then mark it yourself.");
+      input.focus();
+    }
+  }
+
+  function renderResult() {
+    $("asking").hidden = true;
+    $("result").hidden = false;
+    const round = order.map((id) => questions[id]);
+    const right = round.filter((q) => results.get(q.id)?.ok).length;
+    $("score").textContent = `${right} / ${round.length}`;
+    const missed = round.filter((q) => !results.get(q.id)?.ok);
+    $("score-text").textContent = missed.length ? `${Math.round((right / round.length) * 100)}% correct. Review the ones you missed below.` : "Every answer correct.";
+    $("retry-missed").hidden = !missed.length;
+    $("review").replaceChildren(...round.map((q, i) => {
+      const r = results.get(q.id) || {};
+      const detail = r.ok ? correctText(q) : `You: ${yourText(q, r.given) || "(skipped)"} · Answer: ${correctText(q)}`;
+      return el("li", {},
+        el("div", { className: "head" }, el("span", { textContent: `${i + 1}. ${q.prompt}` }), el("span", { className: `pill ${r.ok ? "good" : "bad"}`, textContent: r.ok ? "Correct" : "Missed" })),
+        el("div", { className: "detail", textContent: detail }),
+        q.explanation ? el("div", { className: "detail", textContent: q.explanation }) : null);
+    }));
+    $("retry-missed").focus();
+  }
+
+  function next() { pos += 1; if (pos >= order.length) renderResult(); else renderQuestion(); }
+  function start(ids) {
+    order = ids; pos = 0;
+    ids.forEach((id) => results.delete(id));
+    $("running").textContent = "";
+    $("asking").hidden = false; $("result").hidden = true;
+    renderQuestion();
+  }
+
+  function renderKey() {
+    $("key-list").replaceChildren(...questions.map((q) => el("li", {},
+      el("div", { className: "q", textContent: q.type === "tf" ? `True or false: ${q.prompt}` : q.prompt }),
+      q.type === "mc" ? el("ul", { className: "opts" }, ...q.options.map((o, i) => el("li", { textContent: `${LETTERS[i]}. ${o}` }))) : null,
+      el("div", { className: "ans" }, el("b", { textContent: correctText(q) })),
+      q.keyPoints?.length ? el("div", { className: "why", textContent: `Key points: ${q.keyPoints.join("; ")}` }) : null,
+      q.explanation ? el("div", { className: "why", textContent: q.explanation }) : null)));
+  }
+
+  function show(view) {
+    const isQuiz = view === "quiz";
+    $("quiz-view").hidden = !isQuiz; $("key-view").hidden = isQuiz;
+    $("tab-quiz").setAttribute("aria-pressed", String(isQuiz));
+    $("tab-key").setAttribute("aria-pressed", String(!isQuiz));
+    if (!isQuiz) renderKey();
+  }
+
+  $("tab-quiz").addEventListener("click", () => show("quiz"));
+  $("tab-key").addEventListener("click", () => show("key"));
+  $("print").addEventListener("click", () => window.print());
+  $("restart").addEventListener("click", () => { results.clear(); start(questions.map((q) => q.id)); });
+  $("retry-missed").addEventListener("click", () => start(order.filter((id) => !results.get(id)?.ok)));
+
+  document.addEventListener("keydown", (e) => {
+    if ($("quiz-view").hidden || $("asking").hidden || e.metaKey || e.ctrlKey || e.altKey || e.target.tagName === "TEXTAREA") return;
+    const area = $("answer-area");
+    const k = e.key.toLowerCase();
+    if (!answered && area._choose) {
+      const q = questions[order[pos]];
+      if (q.type === "mc") {
+        const i = /^[1-8]$/.test(k) ? Number(k) - 1 : LETTERS.toLowerCase().indexOf(k);
+        if (k.length === 1 && i >= 0) area._choose(i);
+      } else if (k === "t" || k === "f") area._choose(k === "t" ? 0 : 1);
+    }
+  });
+
+  start(order);
+})();
+</script>
+</body>
+</html>

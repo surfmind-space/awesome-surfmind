@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Flashcards</title>
+<script id="deck" type="application/json">
+{
+  "title": "Photosynthesis",
+  "source": "Selected text",
+  "cards": [
+    { "front": "Where in the plant cell does photosynthesis take place?", "back": "The chloroplasts" },
+    { "front": "Which pigment absorbs light energy for photosynthesis?", "back": "Chlorophyll" },
+    { "front": "In the {{c1::Calvin cycle}}, CO2 is fixed into sugar.", "back": "Calvin cycle", "note": "Cloze card example" }
+  ]
+}
+</script>
+<style>
+  :root {
+    --bg: #f6f5f2; --surface: #ffffff; --text: #1d1d1f; --muted: #6b6b70; --line: #e3e1dc;
+    --accent: #2f5bd3; --accent-soft: #e8eefc; --good: #1f7a4d; --good-soft: #e4f4ea; --warn: #a3520c; --warn-soft: #fbeee0;
+    --radius: 14px; --shadow: 0 1px 2px rgba(0,0,0,.06), 0 8px 24px rgba(0,0,0,.06);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #141416; --surface: #1e1e22; --text: #ececef; --muted: #9a9aa2; --line: #303036;
+      --accent: #7c9cff; --accent-soft: #232b45; --good: #5fd39a; --good-soft: #17301f; --warn: #f0a868; --warn-soft: #3a2a18;
+      --shadow: 0 1px 2px rgba(0,0,0,.4), 0 8px 24px rgba(0,0,0,.3);
+    }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 720px; margin: 0 auto; padding: 24px 16px 48px; }
+  header { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 12px; margin-bottom: 20px; }
+  h1 { font-size: 1.5rem; line-height: 1.2; margin: 0 0 4px; }
+  .meta { color: var(--muted); font-size: .9rem; margin: 0; }
+  button { font: inherit; color: inherit; cursor: pointer; border-radius: 10px; border: 1px solid var(--line); background: var(--surface); padding: 8px 14px; }
+  button:hover { border-color: var(--muted); }
+  button:focus-visible, textarea:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  button.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+  button.good { background: var(--good-soft); border-color: transparent; color: var(--good); font-weight: 600; }
+  button.warn { background: var(--warn-soft); border-color: transparent; color: var(--warn); font-weight: 600; }
+  button[aria-pressed="true"] { background: var(--accent-soft); border-color: var(--accent); color: var(--accent); }
+  button:disabled { opacity: .4; cursor: default; }
+  .tabs { display: flex; gap: 6px; }
+  .progress { height: 6px; background: var(--line); border-radius: 99px; overflow: hidden; margin: 8px 0 16px; }
+  .progress > div { height: 100%; width: 0; background: var(--accent); transition: width .25s ease; }
+  .row { display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap; }
+  .counts { color: var(--muted); font-size: .9rem; }
+  .counts b { font-weight: 600; }
+  .card { perspective: 1200px; width: 100%; padding: 0; border: 0; background: none; text-align: inherit; display: block; }
+  .card:hover { border: 0; }
+  .card-inner { position: relative; min-height: 260px; transition: transform .45s cubic-bezier(.2,.7,.2,1); transform-style: preserve-3d; }
+  .card.flipped .card-inner { transform: rotateY(180deg); }
+  .face { position: absolute; inset: 0; display: flex; flex-direction: column; justify-content: center; align-items: center; gap: 10px; padding: 28px; text-align: center;
+          background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow); backface-visibility: hidden; -webkit-backface-visibility: hidden; overflow: auto; }
+  .face.back { transform: rotateY(180deg); }
+  .face .label { position: absolute; top: 12px; left: 16px; font-size: .75rem; font-weight: 600; color: var(--muted); letter-spacing: .02em; }
+  .face .tag { position: absolute; top: 12px; right: 16px; font-size: .75rem; color: var(--muted); }
+  .face .main { font-size: 1.35rem; line-height: 1.4; overflow-wrap: anywhere; }
+  .face .note { font-size: .9rem; color: var(--muted); }
+  .face .hint { position: absolute; bottom: 12px; font-size: .8rem; color: var(--muted); }
+  mark { background: var(--accent-soft); color: var(--accent); border-radius: 4px; padding: 0 4px; font-weight: 600; }
+  .blank { display: inline-block; min-width: 4ch; border-bottom: 2px solid var(--accent); color: var(--accent); }
+  .controls { display: grid; grid-template-columns: auto 1fr auto; gap: 8px; align-items: center; margin-top: 16px; }
+  .rate { display: flex; gap: 8px; justify-content: center; }
+  .rate button { min-width: 140px; }
+  .keys { color: var(--muted); font-size: .8rem; text-align: center; margin-top: 14px; }
+  kbd { font: inherit; font-size: .75rem; border: 1px solid var(--line); border-bottom-width: 2px; border-radius: 5px; padding: 0 5px; }
+  .done { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow); padding: 32px 24px; text-align: center; }
+  .done h2 { margin: 0 0 6px; font-size: 1.4rem; }
+  .done p { margin: 0 0 20px; color: var(--muted); }
+  .done .actions { display: flex; gap: 8px; justify-content: center; flex-wrap: wrap; }
+  table { width: 100%; border-collapse: collapse; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; }
+  th, td { text-align: left; vertical-align: top; padding: 10px 12px; border-bottom: 1px solid var(--line); overflow-wrap: anywhere; }
+  th { font-size: .8rem; color: var(--muted); font-weight: 600; }
+  tr:last-child td { border-bottom: 0; }
+  td.num { color: var(--muted); width: 2.5em; }
+  .pill { font-size: .75rem; padding: 2px 8px; border-radius: 99px; white-space: nowrap; }
+  .pill.good { background: var(--good-soft); color: var(--good); }
+  .pill.warn { background: var(--warn-soft); color: var(--warn); }
+  dialog { border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); color: var(--text); padding: 20px; width: min(640px, calc(100% - 32px)); box-shadow: var(--shadow); }
+  dialog::backdrop { background: rgba(0,0,0,.35); }
+  dialog h2 { margin: 0 0 6px; font-size: 1.1rem; }
+  dialog p { margin: 0 0 12px; color: var(--muted); font-size: .9rem; }
+  textarea { width: 100%; height: 220px; font: 13px/1.5 ui-monospace, SFMono-Regular, Menlo, monospace; color: var(--text); background: var(--bg); border: 1px solid var(--line); border-radius: 10px; padding: 10px; resize: vertical; white-space: pre; }
+  .dialog-actions { display: flex; justify-content: flex-end; gap: 8px; margin-top: 12px; }
+  [hidden] { display: none !important; }
+  @media (max-width: 520px) {
+    .rate button { min-width: 0; flex: 1; padding: 8px 10px; white-space: nowrap; }
+    .face .main { font-size: 1.15rem; }
+    .card-inner { min-height: 240px; }
+  }
+  @media (hover: none) { .keys { display: none; } }
+  @media (prefers-reduced-motion: reduce) { .card-inner, .progress > div { transition: none; } }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <div>
+      <h1 id="title"></h1>
+      <p class="meta" id="meta"></p>
+    </div>
+    <div class="tabs" role="group" aria-label="View">
+      <button id="tab-study" aria-pressed="true">Study</button>
+      <button id="tab-list" aria-pressed="false">All cards</button>
+      <button id="open-export">Export</button>
+    </div>
+  </header>
+
+  <section id="study">
+    <div class="row">
+      <span id="position" class="counts"></span>
+      <span class="counts"><b id="known">0</b> known · <b id="learning">0</b> still learning</span>
+    </div>
+    <div class="progress" aria-hidden="true"><div id="bar"></div></div>
+
+    <div id="card-area">
+      <button class="card" id="card" aria-live="polite">
+        <div class="card-inner">
+          <div class="face front"><span class="label">Question</span><span class="tag" id="front-tag"></span><div class="main" id="front"></div><span class="hint">Click or press Space to flip</span></div>
+          <div class="face back"><span class="label">Answer</span><span class="tag" id="back-tag"></span><div class="main" id="back"></div><div class="note" id="note"></div></div>
+        </div>
+      </button>
+      <div class="controls">
+        <button id="prev" aria-label="Previous card">←</button>
+        <div class="rate">
+          <button class="warn" id="rate-learning">Still learning</button>
+          <button class="good" id="rate-known">Know it</button>
+        </div>
+        <button id="next" aria-label="Next card">→</button>
+      </div>
+      <div class="row" style="justify-content:center;margin-top:12px">
+        <button id="shuffle" aria-pressed="false">Shuffle</button>
+      </div>
+      <p class="keys"><kbd>Space</kbd> flip · <kbd>←</kbd> <kbd>→</kbd> move · <kbd>1</kbd> still learning · <kbd>2</kbd> know it</p>
+    </div>
+
+    <div class="done" id="done" hidden>
+      <h2 id="done-title"></h2>
+      <p id="done-text"></p>
+      <div class="actions">
+        <button class="primary" id="review-missed">Review the cards I missed</button>
+        <button id="restart">Start over</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="list" hidden>
+    <table>
+      <thead><tr><th>#</th><th>Front</th><th>Back</th><th id="source-col">Source</th><th>Status</th></tr></thead>
+      <tbody id="rows"></tbody>
+    </table>
+  </section>
+</main>
+
+<dialog id="export">
+  <h2>Export for Anki or Quizlet</h2>
+  <p>One card per line, front and back separated by a tab. Paste into Quizlet's import box, or save as a .txt file and import it into Anki.</p>
+  <textarea id="tsv" readonly aria-label="Cards as tab separated text"></textarea>
+  <div class="dialog-actions">
+    <span id="copied" class="counts" style="margin-right:auto;align-self:center"></span>
+    <button id="copy" class="primary">Copy</button>
+    <button id="close-export">Close</button>
+  </div>
+</dialog>
+
+<script>
+(() => {
+  const deck = JSON.parse(document.getElementById("deck").textContent);
+  const cards = (deck.cards || []).map((c, i) => ({ ...c, id: i }));
+  const $ = (id) => document.getElementById(id);
+  const hasSources = cards.some((c) => c.source);
+  const CLOZE = /\{\{c\d+::(.*?)(?:::(.*?))?\}\}/g;
+  const status = new Map();
+  let order = cards.map((c) => c.id);
+  let pos = 0;
+  let flipped = false;
+
+  document.title = deck.title || "Flashcards";
+  $("title").textContent = deck.title || "Flashcards";
+  $("meta").textContent = [deck.source, `${cards.length} card${cards.length === 1 ? "" : "s"}`].filter(Boolean).join(" · ");
+
+  function clozeNodes(text, reveal) {
+    const frag = document.createDocumentFragment();
+    let last = 0;
+    for (const m of text.matchAll(CLOZE)) {
+      frag.append(text.slice(last, m.index));
+      const el = document.createElement(reveal ? "mark" : "span");
+      if (reveal) el.textContent = m[1];
+      else { el.className = "blank"; el.textContent = m[2] ? `[${m[2]}]` : "[…]"; }
+      frag.append(el);
+      last = m.index + m[0].length;
+    }
+    frag.append(text.slice(last));
+    return frag;
+  }
+  const isCloze = (c) => { CLOZE.lastIndex = 0; return CLOZE.test(c.front); };
+  const plain = (s) => String(s ?? "").replace(/\s+/g, " ").trim();
+
+  function render() {
+    const studying = order.length > 0 && pos < order.length;
+    $("card-area").hidden = !studying;
+    $("done").hidden = studying;
+    const known = [...status.values()].filter((s) => s === "known").length;
+    const learning = [...status.values()].filter((s) => s === "learning").length;
+    $("known").textContent = known;
+    $("learning").textContent = learning;
+    $("bar").style.width = `${order.length ? (Math.min(pos, order.length) / order.length) * 100 : 0}%`;
+
+    if (!studying) {
+      const missed = order.filter((id) => status.get(id) !== "known");
+      $("done-title").textContent = missed.length ? `${order.length - missed.length} of ${order.length} known` : `All ${order.length} known`;
+      $("done-text").textContent = missed.length ? `${missed.length} card${missed.length === 1 ? "" : "s"} to review again.` : "Nice work. Shuffle and go again, or move on.";
+      $("review-missed").hidden = !missed.length;
+      $("position").textContent = "Round complete";
+      return;
+    }
+
+    const card = cards[order[pos]];
+    $("position").textContent = `Card ${pos + 1} of ${order.length}`;
+    $("front").replaceChildren(isCloze(card) ? clozeNodes(card.front, false) : card.front);
+    $("back").replaceChildren(isCloze(card) ? clozeNodes(card.front, true) : card.back);
+    $("note").textContent = card.note || "";
+    $("front-tag").textContent = $("back-tag").textContent = card.source || "";
+    $("card").classList.toggle("flipped", flipped);
+    $("card").setAttribute("aria-label", flipped ? "Answer side. Press Space to show the question." : "Question side. Press Space to show the answer.");
+    $("prev").disabled = pos === 0;
+    $("rate-known").disabled = $("rate-learning").disabled = !flipped;
+  }
+
+  function renderList() {
+    $("source-col").hidden = !hasSources;
+    $("rows").replaceChildren(...cards.map((c, i) => {
+      const tr = document.createElement("tr");
+      const cell = (content, cls) => { const td = document.createElement("td"); if (cls) td.className = cls; td.append(content); tr.append(td); return td; };
+      cell(String(i + 1), "num");
+      cell(isCloze(c) ? clozeNodes(c.front, true) : c.front);
+      cell(isCloze(c) ? (c.back || "") : c.back);
+      if (hasSources) cell(c.source || "");
+      const s = status.get(c.id);
+      const pill = document.createElement("span");
+      if (s) { pill.className = `pill ${s === "known" ? "good" : "warn"}`; pill.textContent = s === "known" ? "Known" : "Learning"; }
+      cell(pill);
+      return tr;
+    }));
+  }
+
+  const flip = () => { if (pos < order.length) { flipped = !flipped; render(); } };
+  const go = (d) => { const n = pos + d; if (n < 0 || n > order.length) return; pos = n; flipped = false; render(); };
+  const rate = (s) => { if (!flipped || pos >= order.length) return; status.set(order[pos], s); go(1); };
+  const startRound = (ids) => { order = ids; pos = 0; flipped = false; if ($("shuffle").getAttribute("aria-pressed") === "true") shuffleOrder(); render(); };
+  function shuffleOrder() {
+    const rest = order.slice(pos);
+    for (let i = rest.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [rest[i], rest[j]] = [rest[j], rest[i]]; }
+    order = order.slice(0, pos).concat(rest);
+  }
+  function show(view) {
+    const study = view === "study";
+    $("study").hidden = !study; $("list").hidden = study;
+    $("tab-study").setAttribute("aria-pressed", String(study));
+    $("tab-list").setAttribute("aria-pressed", String(!study));
+    if (!study) renderList();
+  }
+
+  $("card").addEventListener("click", flip);
+  $("prev").addEventListener("click", () => go(-1));
+  $("next").addEventListener("click", () => go(1));
+  $("rate-known").addEventListener("click", () => rate("known"));
+  $("rate-learning").addEventListener("click", () => rate("learning"));
+  $("shuffle").addEventListener("click", (e) => {
+    const on = e.currentTarget.getAttribute("aria-pressed") !== "true";
+    e.currentTarget.setAttribute("aria-pressed", String(on));
+    if (on) { shuffleOrder(); flipped = false; render(); }
+  });
+  $("review-missed").addEventListener("click", () => startRound(order.filter((id) => status.get(id) !== "known")));
+  $("restart").addEventListener("click", () => { status.clear(); startRound(cards.map((c) => c.id)); });
+  $("tab-study").addEventListener("click", () => show("study"));
+  $("tab-list").addEventListener("click", () => show("list"));
+
+  $("open-export").addEventListener("click", () => {
+    $("tsv").value = cards.map((c) => `${plain(c.front)}\t${isCloze(c) ? plain(c.note) : plain(c.back)}`).join("\n");
+    $("copied").textContent = "";
+    $("export").showModal();
+    $("tsv").select();
+  });
+  $("close-export").addEventListener("click", () => $("export").close());
+  $("copy").addEventListener("click", async () => {
+    $("tsv").select();
+    let ok = false;
+    try { await navigator.clipboard.writeText($("tsv").value); ok = true; } catch { try { ok = document.execCommand("copy"); } catch {} }
+    $("copied").textContent = ok ? "Copied" : "Press Ctrl+C or ⌘C to copy the selected text";
+  });
+
+  document.addEventListener("keydown", (e) => {
+    if ($("export").open || $("study").hidden || e.metaKey || e.ctrlKey || e.altKey) return;
+    if (e.key === " " || e.key === "Enter") { if (e.target.tagName === "BUTTON" && e.target.id !== "card") return; e.preventDefault(); flip(); }
+    else if (e.key === "ArrowRight") go(1);
+    else if (e.key === "ArrowLeft") go(-1);
+    else if (e.key === "1") rate("learning");
+    else if (e.key === "2") rate("known");
+  });
+
+  render();
+})();
+</script>
+</body>
+</html>

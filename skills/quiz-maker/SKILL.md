@@ -1,6 +1,6 @@
 ---
 name: quiz-maker
-description: Creates quizzes and practice questions from the current page, selected tabs, attached files, or selected text, with multiple choice, true or false, and short answer questions plus an answer key that explains each answer. Use when the user says "make a quiz", "quiz me", "test my understanding", "practice questions", "exam questions", "comprehension questions", or "create a test from this".
+description: Creates quizzes and practice questions from the current page, selected tabs, attached files, or selected text, with multiple choice, true or false, and short answer questions plus an answer key that explains each answer, as an interactive quiz app that checks each answer and keeps score, or as text. Use when the user says "make a quiz", "quiz me", "test my understanding", "practice questions", "exam questions", "comprehension questions", or "create a test from this".
 author: surfmind
 metadata:
   icon: MessageCircleQuestion
@@ -45,17 +45,37 @@ If a source is truncated, empty, or unreadable, quiz on what is available and sa
 
 ## 4. Output
 
-The very first line is one line stating the source(s), the number of questions, and the mix of types; put no title or heading before it.
+Make an interactive quiz app when the `create_artifact` tool is available, unless the user asks for text, a printable or copyable quiz, or to be quizzed in the chat.
+
+1. Read the template with `get_skill_file` (`file_path`: `assets/quiz.html`).
+2. Replace only the JSON inside `<script id="quiz" type="application/json">` and keep every other byte of the template unchanged.
+   The JSON is `{"title": "<topic>", "source": "<source name(s)>", "questions": [...]}`, with each question in one of these shapes:
+   - Multiple choice: `{"type": "mc", "prompt": "...", "options": ["...", "...", "...", "..."], "answer": <index 0 to 3>, "explanation": "..."}`.
+   - True or false: `{"type": "tf", "prompt": "<the statement, without a True or false prefix>", "answer": true or false, "explanation": "..."}`.
+   - Short answer: `{"type": "short", "prompt": "...", "answer": "<model answer>", "keyPoints": ["...", "..."], "explanation": "..."}`.
+   Add `"source": "<short source name>"` to each question only when there are several sources.
+   The JSON must be valid, and any `</` inside a string must be written as `<\/`.
+3. Call `create_artifact` with `kind` `html`, a `title` like "French Revolution quiz", a matching kebab-case `filename` such as `french-revolution-quiz.html`, and the filled template as `content`.
+   To change questions in a quiz already in the chat, pass its `artifact_id` with the full new content.
+4. Reply in chat with one line stating the source(s), the number of questions, and the mix of types; don't repeat the questions or answers.
+
+The app asks one question at a time, shows whether each answer is right with its explanation, lets the user mark their own short answers against the key points, keeps score, offers a retry of the missed questions, and has a printable answer key.
+
+Give the text output below instead when the user asks for text, when `create_artifact` or `get_skill_file` is not offered (artifacts are off, or the user is out of credits), or when either call fails.
+
+**Text output:** the very first line is one line stating the source(s), the number of questions, and the mix of types; put no title or heading before it.
 Then give the **Questions**, numbered, with options for multiple choice, and with no answers marked.
 Then give the **Answer key** in a separate section after all the questions: for every question, including short answer, the correct answer and a one-sentence explanation grounded in the source.
 For short answer, add the expected key points after that sentence.
 
-**Interactive mode:** if the user says "quiz me" or asks to be tested one question at a time, ask a single question, wait for their answer, tell them whether it is right with a short explanation, then ask the next.
+**Quiz in the chat:** if the user asks to be quizzed in the chat or one question at a time, or says "quiz me" when `create_artifact` is not available, ask a single question, wait for their answer, tell them whether it is right with a short explanation, then ask the next.
 Finish with their score and the topics to review.
 
 ## Example
 
 Source: the current page, an article about the French Revolution.
+
+Text output:
 
 > 3 questions from the current page: 2 multiple choice, 1 true or false.
 >
