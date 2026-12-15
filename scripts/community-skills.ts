@@ -215,11 +215,12 @@ function normalizeSkillFolderUrl(url: string, filePath: string): string {
     Boolean(repo) &&
     view === "tree" &&
     Boolean(branch) &&
+    !/^[0-9a-f]{7,40}$/i.test(branch) &&
     folderParts.at(-1) !== "SKILL.md";
 
   if (!isSkillFolder) {
     throw new Error(
-      `${filePath}: url must be a GitHub skill folder URL, for example https://github.com/acme/repo/tree/main or https://github.com/acme/repo/tree/main/skills/my-skill`,
+      `${filePath}: url must be a GitHub skill folder URL on a branch (not a commit SHA), for example https://github.com/acme/repo/tree/main or https://github.com/acme/repo/tree/main/skills/my-skill`,
     );
   }
 

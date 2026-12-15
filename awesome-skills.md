@@ -109,7 +109,7 @@ Community-maintained SurfMind-compatible skills.
 | [Niche Research](https://github.com/charlie947/social-media-skills/tree/main/skills/niche-research) | charlie947 | minnxdao | Reading & Research, Social & Content | Find the past week's news and stories in your niche and turn them into post angles worth writing about. |  |
 | [Content Matrix](https://github.com/charlie947/social-media-skills/tree/main/skills/content-matrix) | charlie947 | minnxdao | Social & Content, Marketing & Sales | Build a content plan that crosses your topic pillars with post formats, giving a grid of ready post ideas. |  |
 | [Profile Optimizer](https://github.com/charlie947/social-media-skills/tree/main/skills/profile-optimizer) | charlie947 | minnxdao | Writing & Communication, Career | Rewrite your LinkedIn headline, about section and featured items around your audience and point of view. |  |
-| [Schema Markup](https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer/tree/1b58d4f1cd9795460d896c2e57666dd4bbf2a5e8/skills/schema-markup) | akii-technologies-ltd | akii-technologies | Marketing & Sales, Coding & Development | Draft and check proposed Schema.org JSON-LD inline for one open page using visible page facts. |  |
+| [Schema Markup](https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer/tree/main/skills/schema-markup) | akii-technologies-ltd | akii-technologies | Marketing & Sales, Coding & Development | Draft and check proposed Schema.org JSON-LD inline for one open page using visible page facts. |  |
 <!-- surfmind:awesome-table:end -->
 
 ## Entries
@@ -2143,12 +2143,12 @@ Draft and check proposed Schema.org JSON-LD inline for one open page using visib
 
 Use SurfMind's current-page context and a configured AI model. Public skills are available on SurfMind's Free plan with sign-in. Local models are supported, and hosted model charges depend on your provider.
 
-- Source: https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer/tree/1b58d4f1cd9795460d896c2e57666dd4bbf2a5e8/skills/schema-markup
+- Source: https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer/tree/main/skills/schema-markup
 - Submitted by: akii-technologies
 - Tags: marketing, code
 
 <!-- surfmind:community-skill
-url: https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer/tree/1b58d4f1cd9795460d896c2e57666dd4bbf2a5e8/skills/schema-markup
+url: https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer/tree/main/skills/schema-markup
 shortDescription: Draft and check proposed Schema.org JSON-LD inline for one open page using visible page facts.
 submittedBy: "akii-technologies"
 tags:

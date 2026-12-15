@@ -111,6 +111,18 @@ test("allows a tree URL whose skill folder is the repo root", () => {
   );
 });
 
+test("rejects a tree URL pinned to a commit SHA", () => {
+  const pinned = exampleMarkdown.replace(
+    "https://github.com/acme/surfmind-skills/tree/main/skills/research-assistant",
+    "https://github.com/acme/surfmind-skills/tree/1b58d4f1cd9795460d896c2e57666dd4bbf2a5e8/skills/research-assistant",
+  );
+
+  assert.throws(
+    () => parseCommunitySkills(pinned, "awesome-skills.md"),
+    /not a commit SHA/,
+  );
+});
+
 test("rejects unknown community skill tags", () => {
   const unknownTag = exampleMarkdown.replace("  - learning", "  - nope");
 
