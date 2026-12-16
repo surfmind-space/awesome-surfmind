@@ -110,6 +110,7 @@ Community-maintained SurfMind-compatible skills.
 | [Content Matrix](https://github.com/charlie947/social-media-skills/tree/main/skills/content-matrix) | charlie947 | minnxdao | Social & Content, Marketing & Sales | Build a content plan that crosses your topic pillars with post formats, giving a grid of ready post ideas. |  |
 | [Profile Optimizer](https://github.com/charlie947/social-media-skills/tree/main/skills/profile-optimizer) | charlie947 | minnxdao | Writing & Communication, Career | Rewrite your LinkedIn headline, about section and featured items around your audience and point of view. |  |
 | [Schema Markup](https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer/tree/main/skills/schema-markup) | akii-technologies-ltd | akii-technologies | Marketing & Sales, Coding & Development | Draft and check proposed Schema.org JSON-LD inline for one open page using visible page facts. |  |
+| [Clinical Lab Result Interpreter](https://github.com/healthvietnam/healthvietnam.com/tree/main/skills/lab-result-interpreter) | healthvietnam | pluginmd | Reading & Research, Data & Analytics | Interpret routine clinical lab results (HbA1c, lipid panel, CKD-EPI 2021 eGFR, FIB-4, HOMA-IR/TyG) and convert SI vs conventional units across 8 languages. | [Website](https://healthvietnam.com) · [MCP Endpoint](https://healthvietnam.com/mcp) |
 <!-- surfmind:awesome-table:end -->
 
 ## Entries
@@ -2154,6 +2155,38 @@ submittedBy: "akii-technologies"
 tags:
   - marketing
   - code
+-->
+
+</details>
+<details>
+<summary><strong>Clinical Lab Result Interpreter</strong></summary>
+
+Interpret routine clinical lab results (HbA1c, lipid panel, kidney eGFR CKD-EPI 2021, liver FIB-4, HOMA-IR/TyG insulin resistance, and SI mmol/L vs mg/dL units) using Health Vietnam's evidence-based calculators and methodology in 8 languages.
+
+- Source: https://github.com/healthvietnam/healthvietnam.com/tree/main/skills/lab-result-interpreter
+- Submitted by: pluginmd
+- Tags: research, data
+
+---
+
+Part of Health Vietnam's open clinical tools suite: 5 installable `SKILL.md` skills, a zero-auth Remote MCP server (`https://healthvietnam.com/mcp`), 16 core WHO/Asia-Pacific interactive calculators (41 total free browser-private tools), and a 15-language GitHub documentation directory (non-diagnostic).
+
+- Website: https://healthvietnam.com
+- MCP Endpoint: https://healthvietnam.com/mcp
+
+<!-- surfmind:community-skill
+url: https://github.com/healthvietnam/healthvietnam.com/tree/main/skills/lab-result-interpreter
+shortDescription: Interpret routine clinical lab results (HbA1c, lipid panel, CKD-EPI 2021 eGFR, FIB-4, HOMA-IR/TyG) and convert SI vs conventional units across 8 languages.
+submittedBy: "pluginmd"
+tags:
+  - research
+  - data
+promotion:
+  text: Part of Health Vietnam's open clinical tools suite with 5 SKILL.md skills, a zero-auth Remote MCP server, 16 core calculators (41 total tools), and a 15-language directory.
+  website: https://healthvietnam.com
+  links:
+    - label: MCP Endpoint
+      url: https://healthvietnam.com/mcp
 -->
 
 </details>
