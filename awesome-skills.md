@@ -111,6 +111,7 @@ Community-maintained SurfMind-compatible skills.
 | [Profile Optimizer](https://github.com/charlie947/social-media-skills/tree/main/skills/profile-optimizer) | charlie947 | minnxdao | Writing & Communication, Career | Rewrite your LinkedIn headline, about section and featured items around your audience and point of view. |  |
 | [Schema Markup](https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer/tree/main/skills/schema-markup) | akii-technologies-ltd | akii-technologies | Marketing & Sales, Coding & Development | Draft and check proposed Schema.org JSON-LD inline for one open page using visible page facts. |  |
 | [Clinical Lab Result Interpreter](https://github.com/healthvietnam/healthvietnam.com/tree/main/skills/lab-result-interpreter) | healthvietnam | pluginmd | Reading & Research, Data & Analytics | Interpret routine clinical lab results (HbA1c, lipid panel, CKD-EPI 2021 eGFR, FIB-4, HOMA-IR/TyG) and convert SI vs conventional units across 8 languages. | [Website](https://healthvietnam.com) · [MCP Endpoint](https://healthvietnam.com/mcp) |
+| [Salary Research](https://github.com/thejobsapi/skills/tree/main/skills/salary-research) | thejobsapi | thejobsapi | Career, Data & Analytics | Compare advertised pay by country, currency and pay period. Count ads with only a minimum separately so they do not distort median ranges. | [Website](https://thejobsapi.com) |
 <!-- surfmind:awesome-table:end -->
 
 ## Entries
@@ -2187,6 +2188,33 @@ promotion:
   links:
     - label: MCP Endpoint
       url: https://healthvietnam.com/mcp
+-->
+
+</details>
+
+<details>
+<summary><strong>Salary Research</strong></summary>
+
+Compare advertised pay by country, currency and pay period. Count ads with only a minimum separately so they do not distort median ranges.
+
+- Source: https://github.com/thejobsapi/skills/tree/main/skills/salary-research
+- Submitted by: thejobsapi
+- Tags: career, data
+
+---
+
+Maintained by The [Jobs API](https://thejobsapi.com). The included example works offline with Python 3.10 or newer.
+
+<!-- surfmind:community-skill
+url: https://github.com/thejobsapi/skills/tree/main/skills/salary-research
+shortDescription: Compare advertised pay by country, currency and pay period. Count ads with only a minimum separately so they do not distort median ranges.
+submittedBy: "thejobsapi"
+tags:
+  - career
+  - data
+promotion:
+  text: The included example works offline with Python 3.10 or newer.
+  website: https://thejobsapi.com
 -->
 
 </details>
